@@ -1,0 +1,825 @@
+{
+ "meta": {
+  "title": "Woolworths cyberattack: what's known",
+  "updated": "Thursday 10 December 2026, 1:49pm (NZDT)",
+  "updated_iso": "2026-12-10T13:49+13:00",
+  "kicker": "Briefing · Thursday 10 December 2026",
+  "h1": "What's known about the Woolworths cyberattack",
+  "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
+  "summary": "Woolworths has had two cyber incidents in a week. Online shopping, the app and Everyday Rewards online services have been off since Tuesday 8 December, and Woolworths still says it has no timeframe to restore them. NZ stores are open and cards and cash work. The NZ Herald reported on Tuesday night that Woolworths NZ told suppliers deliveries to three distribution centres were suspended until further notice, and nothing found since says that has been lifted. No NZ report of empty shelves has turned up, and nothing shows PAK'nSAVE or New World under strain. Woolworths has not said the attack is ransomware."
+ },
+ "tiles": [
+  {
+   "label": "NZ stores",
+   "state": "Open",
+   "cls": "confirmed",
+   "note": "EFTPOS, cards and cash working; FreshChoice delivery available",
+   "src": [
+    "oneNews"
+   ]
+  },
+  {
+   "label": "Online shopping, app, lockers",
+   "state": "Offline",
+   "cls": "confirmed",
+   "note": "Since Tue 8 Dec; no restore date given",
+   "src": [
+    "rnzKnow",
+    "rnzReeling"
+   ]
+  },
+  {
+   "label": "Supplier deliveries to 3 NZ DCs",
+   "state": "Reported suspended",
+   "cls": "reported",
+   "note": "NZ Herald, 8 Dec 9:28pm; no later update found",
+   "src": [
+    "heraldDC"
+   ]
+  },
+  {
+   "label": "Is it ransomware?",
+   "state": "Not confirmed",
+   "cls": "unknown",
+   "note": "Woolworths has not said so or named a group",
+   "src": [
+    "wowUpdate"
+   ]
+  }
+ ],
+ "latest": [
+  {
+   "when": "2026-12-10",
+   "stamp": "Thu 10 Dec, 1:02pm NZDT",
+   "tag": "Confirmed",
+   "cls": "confirmed",
+   "text": "RNZ: online services remain offline on both sides of the Tasman with no indicated timeframe. The head of the National Cyber Security Centre, Catriona Robinson, said Woolworths' actions were the right thing to do and were like quarantining a sick person. Workers First Union deputy secretary Rudd Hughes said union members were turning up to work and expecting to be paid, and Woolworths had indicated it would pay them. Simon Tallon of The Fresh Berry Company said his team was filling orders already placed by Woolworths, but no changes could be made to them: \"If demand is strong out there, maybe some of the berry displays are not getting refilled as much.\" Massey University's Bodo Lang said he did not expect a significant shift in in-store shopping to other supermarkets. RNZ said Foodstuffs had not yet responded to a request about whether online shopping had moved to its supermarkets.",
+   "src": [
+    "rnzReeling"
+   ]
+  },
+  {
+   "when": "2026-12-10",
+   "stamp": "Thu 10 Dec, 12:23pm NZDT (Australia)",
+   "tag": "Reported (internal communication, Australia)",
+   "cls": "reported",
+   "text": "ABC reports that Woolworths has restarted deliveries from its distribution centres to its \"highest-trading\" stores in Australia, according to an internal staff communication it has seen. The same post says many normal digital systems remain offline and staff should use email for stock lists. Woolworths had not yet commented. This concerns Australia; nothing equivalent has been found for the NZ distribution centres.",
+   "src": [
+    "abcLive10"
+   ]
+  },
+  {
+   "when": "2026-12-10",
+   "stamp": "Thu 10 Dec, 11:28am NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "AFR: Woolworths has reassured suppliers they will be paid. It also reports that Coles has written to suppliers urging them not to send additional goods to its distribution centres while it deals with a surge in demand. This is in Australia; no equivalent NZ report has been found for PAK'nSAVE or New World.",
+   "src": [
+    "afrSuppliers"
+   ]
+  },
+  {
+   "when": "2026-12-09",
+   "stamp": "Wed 9 Dec, 6:27pm NZDT",
+   "tag": "Confirmed (Privacy Commissioner statement); NZ data status unknown",
+   "cls": "confirmed",
+   "text": "Stuff: the Office of the Privacy Commissioner says Woolworths has been in contact and that it will continue to work with Woolworths as it investigates the privacy breach. It is still not confirmed whether any New Zealand customer data has been taken. Woolworths NZ's managing director told customers it had spoken with the National Cyber Security Centre and the Privacy Commissioner but did not say whether NZ data was affected. Woolworths NZ had 2.3 million Everyday Rewards members at the end of June, per its 2026 results as cited by Stuff.",
+   "src": [
+    "stuffPrivacy"
+   ]
+  },
+  {
+   "when": "2026-12-08",
+   "stamp": "Tue 8 Dec (background, newly sourced)",
+   "tag": "Unverified claim",
+   "cls": "unverified",
+   "text": "A claim of responsibility: a seller calling itself \"KrimCo\", which advertised the first breach's data for sale, is described by SBS (AAP) as a self-proclaimed thief with \"no history behind it\". Rapid7's Christiaan Beek told SBS the claim itself has not been verified. SBS also says CEO Amanda Bardwell has ruled out bowing to ransom demands. Woolworths has not confirmed who is behind either incident.",
+   "src": [
+    "sbsKrimco",
+    "abcDarkweb"
+   ]
+  },
+  {
+   "when": "2026-12-09",
+   "stamp": "Wed 9 Dec (NZ, context)",
+   "tag": "Reported",
+   "cls": "reported",
+   "text": "The Post reports that Foodstuffs, Woolworths' main competitor in NZ, said it was reviewing its contingency arrangements to be ready to respond to any disruption and \"manage any changes in demand\". The page is dated 8 Dec but its text refers to Wednesday, so the exact date is unclear.",
+   "src": [
+    "post"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "iso": "2026-12-03",
+   "lead": "Thu 3 – Fri 4 Dec",
+   "title": "Everyday Rewards database breached",
+   "text": "About 14 million customer records accessed: names, dates of birth, addresses, emails, phones and Rewards numbers, but no passwords or payment details. Woolworths said NZ customers were not affected. On 4 Dec the CEO said no ransom demand had been received yet.",
+   "src": [
+    "heraldBreach",
+    "afr"
+   ]
+  },
+  {
+   "iso": "2026-12-07",
+   "lead": "Mon 7 Dec",
+   "title": "Data for 10.3 million Australians listed on the dark web",
+   "text": "Listed by a forum user called KrimCo. CEO Amanda Bardwell said Woolworths could not verify the data was theirs.",
+   "src": [
+    "abcDarkweb"
+   ]
+  },
+  {
+   "iso": "2026-12-08",
+   "lead": "Tue 8 Dec",
+   "title": "Second incident; online shopping shut down",
+   "text": "Woolworths reported potential unauthorised activity by cyber criminals across additional systems and isolated them. Online shopping, the app and loyalty went offline for Woolworths AU and NZ, BIG W and Milkrun. At BWS and Dan Murphy's only Pickup and Deliver Now were disrupted.",
+   "src": [
+    "wowUpdate",
+    "smhFallout"
+   ]
+  },
+  {
+   "iso": "2026-12-08",
+   "lead": "Tue 8 Dec, 9:28pm",
+   "title": "Woolworths NZ suspends supplier deliveries to three DCs",
+   "text": "Suppliers were told scheduled deliveries to the Auckland Regional, Auckland National and Christchurch Regional distribution centres were suspended until further notice, and Woolworths couldn't make pickups. This covers ambient (shelf-stable) stock, about half of products, plus some fresh and frozen. No later update found.",
+   "src": [
+    "heraldDC"
+   ]
+  },
+  {
+   "iso": "2026-12-09",
+   "lead": "Wed 9 Dec",
+   "title": "Outstanding online orders cancelled",
+   "text": "NZ MD Sally Copland emailed customers that outstanding online orders were cancelled and payment holds released.",
+   "src": [
+    "supNews",
+    "stuffKnow"
+   ]
+  },
+  {
+   "iso": "2026-12-09",
+   "lead": "Wed 9 Dec",
+   "title": "Australian union: warehouse system down",
+   "text": "The Australian Transport Workers' Union said the warehouse management system was down and DCs were working manually.",
+   "src": [
+    "abcTwu",
+    "twu"
+   ]
+  },
+  {
+   "iso": "2026-12-09",
+   "lead": "Wed 9 Dec",
+   "title": "CEO and minister say stock is moving",
+   "text": "Bardwell acknowledged technical challenges at some DCs but said stock is flowing through manual procedures. Home Affairs Minister Tony Burke ran National Coordination Mechanism talks and said the shelves remain stocked and supply lines remain open.",
+   "src": [
+    "heraldCeo",
+    "burke"
+   ]
+  },
+  {
+   "iso": "2026-12-09",
+   "lead": "Wed 9 Dec, 6:27pm",
+   "title": "Privacy Commissioner working with Woolworths",
+   "text": "The Office of the Privacy Commissioner says it is working with Woolworths as it investigates a privacy breach. Whether NZ customer data was taken is still unconfirmed.",
+   "src": [
+    "stuffPrivacy"
+   ]
+  },
+  {
+   "iso": "2026-12-10",
+   "lead": "Thu 10 Dec, morning",
+   "title": "Still down, no timeframe",
+   "text": "RNZ at 10:23am found the site still down with no timeframe. At 11:51am RNZ reported NZ public sector bosses were called to an emergency briefing over growing cyber threats.",
+   "src": [
+    "rnzKnow",
+    "rnzBriefing"
+   ]
+  },
+  {
+   "iso": "2026-12-10",
+   "lead": "Thu 10 Dec, about noon",
+   "title": "Endeavour says its systems were hit too",
+   "text": "Endeavour Group (BWS, Dan Murphy's), which shares some technology with Woolworths, said some of its systems were impacted by the Woolworths incident, with trading continuing.",
+   "src": [
+    "edv",
+    "xEdv"
+   ]
+  },
+  {
+   "iso": "2026-12-10",
+   "lead": "Thu 10 Dec, 12:23pm (Australia)",
+   "title": "Reported restart of some Australian DC deliveries",
+   "text": "ABC reports, from an internal staff communication, that deliveries from Woolworths distribution centres to its highest-trading stores in Australia have restarted.",
+   "src": [
+    "abcLive10"
+   ]
+  },
+  {
+   "iso": "2026-12-10",
+   "lead": "Thu 10 Dec, 1:02pm",
+   "title": "Suppliers, staff and the cyber agency comment",
+   "text": "RNZ speaks to the National Cyber Security Centre, a union and a berry supplier; online services remain offline with no timeframe.",
+   "src": [
+    "rnzReeling"
+   ]
+  }
+ ],
+ "claims": [
+  [
+   "Online shopping, app and Rewards online services are offline, with no restore date",
+   "Confirmed",
+   "confirmed",
+   [
+    "rnzKnow",
+    "rnzReeling"
+   ]
+  ],
+  [
+   "NZ stores are open; EFTPOS, cards and cash work; FreshChoice delivery available",
+   "Confirmed",
+   "confirmed",
+   [
+    "oneNews"
+   ]
+  ],
+  [
+   "NZ customers were not in the first (Rewards) data breach",
+   "Confirmed by Woolworths",
+   "confirmed",
+   [
+    "heraldBreach"
+   ]
+  ],
+  [
+   "Whether NZ customer data was touched by the second incident",
+   "Not known; Woolworths hasn't said",
+   "unknown",
+   [
+    "stuffKnow",
+    "stuffPrivacy"
+   ]
+  ],
+  [
+   "The Privacy Commissioner is working with Woolworths on the breach",
+   "Confirmed by the Commissioner's office",
+   "confirmed",
+   [
+    "stuffPrivacy"
+   ]
+  ],
+  [
+   "Woolworths NZ told suppliers deliveries to three DCs were suspended until further notice",
+   "Reported; no later update on whether it's lifted",
+   "reported",
+   [
+    "heraldDC"
+   ]
+  ],
+  [
+   "Woolworths has restarted some DC deliveries to its highest-trading stores",
+   "Reported for Australia only, from an internal communication seen by ABC",
+   "reported",
+   [
+    "abcLive10"
+   ]
+  ],
+  [
+   "Christchurch ambient DC accepted no deliveries on Wednesday; Rolleston chilled and frozen open",
+   "Unverified (Reddit)",
+   "unverified",
+   [
+    "rdChch"
+   ]
+  ],
+  [
+   "NZ supplier orders are back on pen and paper",
+   "Unverified, second-hand (Reddit)",
+   "unverified",
+   [
+    "rdPen"
+   ]
+  ],
+  [
+   "Systems would resume within 30 minutes",
+   "Unverified; no sign of it two hours later",
+   "unverified",
+   [
+    "rd30min"
+   ]
+  ],
+  [
+   "Some Woolworths stores were told to expect up to seven days of disruption",
+   "Unverified (unnamed inside sources)",
+   "unverified",
+   [
+    "eftm"
+   ]
+  ],
+  [
+   "Woolworths stores will run out of things in a day or so",
+   "Not supported by anything found (a tip passed on to the author)",
+   "notsupported",
+   []
+  ],
+  [
+   "The attack is ransomware",
+   "Not confirmed by Woolworths",
+   "unknown",
+   [
+    "wowUpdate"
+   ]
+  ],
+  [
+   "\"KrimCo\" is behind the attacks",
+   "Unverified claim by a new, unknown name; Woolworths has not confirmed it",
+   "unverified",
+   [
+    "sbsKrimco",
+    "abcDarkweb"
+   ]
+  ],
+  [
+   "Rival supermarkets in NZ are under strain",
+   "No NZ reports found; pressure reported at Coles in Australia",
+   "notsupported",
+   [
+    "eftm",
+    "afrSuppliers"
+   ]
+  ]
+ ],
+ "nz": {
+  "rows": [
+   [
+    "Woolworths NZ and FreshChoice stores",
+    "Open; staffed and self-checkouts working"
+   ],
+   [
+    "Payments in store",
+    "EFTPOS, credit cards and cash working"
+   ],
+   [
+    "Woolworths NZ website, app, online orders, lockers",
+    "Offline since Tue 8 Dec; no timeframe"
+   ],
+   [
+    "FreshChoice delivery",
+    "Available"
+   ],
+   [
+    "Everyday Rewards",
+    "Card can be scanned in store; points can't be seen or spent online"
+   ],
+   [
+    "Supplier deliveries into Auckland Regional, Auckland National, Christchurch Regional DCs",
+    "Suspended until further notice (NZ Herald, 8 Dec 9:28pm); no update since"
+   ],
+   [
+    "Shelves in NZ",
+    "No empty-shelf reports found"
+   ]
+  ],
+  "src": [
+   "oneNews",
+   "rnzKnow",
+   "heraldDC"
+  ],
+  "paras": [
+   {
+    "text": "The suspension notice covered ambient distribution nationwide, about half of supermarket products, including cooking oil, breakfast cereals and fizzy drinks, and also reached some fresh and frozen suppliers.",
+    "src": [
+     "heraldDC"
+    ]
+   },
+   {
+    "text": "A Chinese-language NZ outlet reported suppliers warning of gaps if the problem lasted into the Christmas season.",
+    "src": [
+     "nzet"
+    ]
+   },
+   {
+    "text": "On the other side, Bardwell said manual procedures were keeping stock flowing into stores.",
+    "src": [
+     "stuffCeo"
+    ]
+   },
+   {
+    "text": "RNZ (1:02pm, 10 Dec) quotes a berry supplier saying already-placed orders are being filled but cannot be changed, so displays may not be refilled as much if demand is strong.",
+    "src": [
+     "rnzReeling"
+    ]
+   }
+  ],
+  "social": [
+   {
+    "text": "NZ, 9 Dec 9:33pm: a Reddit user said the Christchurch ambient DC took no deliveries that day, while Rolleston chilled and frozen was still open.",
+    "src": [
+     "rdChch"
+    ]
+   },
+   {
+    "text": "NZ, 10 Dec 8:01am: a Reddit user said they had heard supplier orders had gone back to pen and paper.",
+    "src": [
+     "rdPen"
+    ]
+   },
+   {
+    "text": "Australia, supplier: orders were placed by hand, about 15 lines instead of the usual 90.",
+    "src": [
+     "rdSupplier"
+    ]
+   },
+   {
+    "text": "Australia, DC worker: they couldn't print pick lists for ambient stock.",
+    "src": [
+     "rdDcWorker"
+    ]
+   },
+   {
+    "text": "Australia, store worker: deliveries that arrived had been picked three days earlier, so the real test is this weekend.",
+    "src": [
+     "xStore"
+    ]
+   }
+  ]
+ },
+ "ransom": {
+  "rows": [
+   [
+    "Woolworths describes unauthorised activity by cyber criminals and says it isolated affected systems",
+    "Known"
+   ],
+   [
+    "Woolworths has not said it is ransomware or named a group",
+    "Known"
+   ],
+   [
+    "On 4 Dec the CEO said no ransom demand had been received yet",
+    "Known (AFR)"
+   ],
+   [
+    "Later reports say Bardwell ruled out paying ransom demands",
+    "Reported (The West Australian, SBS)"
+   ],
+   [
+    "\"KrimCo\" claimed the first breach on a cybercrime forum and offered the data for sale",
+    "Claim by the actor; not verified by Woolworths. SBS quotes Rapid7 saying KrimCo is a new name with no track record"
+   ],
+   [
+    "Going back to paper fits attackers encrypting systems, or Woolworths switching them off itself to contain the attack",
+    "Inference"
+   ],
+   [
+    "Data theft, a dark-web listing, then systems hit looks like the extortion pattern seen at M&S and Co-op in the UK in 2025",
+    "Inference"
+   ]
+  ],
+  "src": [
+   "wowUpdate",
+   "afr",
+   "west",
+   "abcDarkweb",
+   "sbsKrimco"
+  ]
+ },
+ "scenarios": [
+  {
+   "lead": "A",
+   "title": "Systems restored within days",
+   "text": "Signs to watch: Woolworths gives a restore date; the website and app come back; suppliers are told DC deliveries have resumed. Effect: online shopping and Rewards return, and the supply worry fades."
+  },
+  {
+   "lead": "B",
+   "title": "Manual operations drag on, with patchy gaps",
+   "text": "Signs to watch: the DC suspension stays in place; workers keep posting about paper orders and missing pick lists; gaps show up in shelf-stable lines around the weekend and into the pre-Christmas rush. Effect: some shelf-stable items may be missing at Woolworths, with shoppers able to use other supermarkets for a normal shop."
+  },
+  {
+   "lead": "C",
+   "title": "Extortion or data-leak escalation",
+   "text": "Signs to watch: a group claims the second incident; stolen data is published; Woolworths says NZ customer data was affected. Effect: more convincing scam emails, texts and calls. Messages about the breach should be treated as suspect."
+  },
+  {
+   "lead": "D",
+   "title": "Spillover to Foodstuffs",
+   "text": "Signs to watch: reports of queues or gaps at PAK'nSAVE or New World; Foodstuffs comments on demand. So far this has only been reported at Coles in Australia, so there's nothing pointing to it in NZ."
+  }
+ ],
+ "shoppers": {
+  "items": [
+   "Nothing reported so far points to a need for a large stock-up; a normal week's shop is reasonable.",
+   "Woolworths stores are open and cards and cash work, so in-store shopping is fine. PAK'nSAVE and New World (Foodstuffs) are separate supply chains, and nothing shows them under strain.",
+   "Scan your Everyday Rewards card in store and keep receipts, since points can't be seen or spent right now.",
+   "Online orders can't be placed until Woolworths restores its systems; outstanding orders were cancelled and refunded, though some customers say card payment holds are slow to clear.",
+   "Be wary of emails, texts or calls about the breach. Fake Everyday Rewards emails are already going around in Australia, and Woolworths says it will never ask for passwords or banking details.",
+   "If you're worried about your data, the Privacy Commissioner's advice includes contacting your bank if card or account details are exposed, changing passwords linked to a compromised email, and watching for fake emails impersonating legitimate organisations.",
+   "Woolworths NZ customer support: 0800 40 40 40."
+  ],
+  "src": [
+   "abcScam",
+   "supNews",
+   "stuffPrivacy",
+   "rnzReeling"
+  ]
+ },
+ "sources_order": [
+  "heraldBreach",
+  "afr",
+  "abcDarkweb",
+  "sbsKrimco",
+  "wowUpdate",
+  "heraldDC",
+  "post",
+  "smhFallout",
+  "supNews",
+  "stuffKnow",
+  "stuffCeo",
+  "stuffPrivacy",
+  "abcTwu",
+  "twu",
+  "heraldCeo",
+  "burke",
+  "oneNews",
+  "eftm",
+  "nzet",
+  "rnzKnow",
+  "rnzBriefing",
+  "rnzReeling",
+  "afrSuppliers",
+  "abcLive10",
+  "abcScam",
+  "edv",
+  "xEdv",
+  "west",
+  "rnzMedia",
+  "rnzMfat",
+  "rdChch",
+  "rdPen",
+  "rd30min",
+  "rdSupplier",
+  "rdDcWorker",
+  "xStore"
+ ],
+ "sources": {
+  "heraldBreach": {
+   "t": "Woolworths NZ customers unaffected by Australia's largest data breach",
+   "site": "NZ Herald",
+   "when": "4 Dec 2026, 7:44pm NZDT",
+   "short": "NZ Herald, 4 Dec",
+   "href": "https://www.nzherald.co.nz/business/woolworths-new-zealand-customers-unaffected-by-australias-largest-data-breach/TN3CY2C3FVF2BI7LENFDXARGSM/"
+  },
+  "afr": {
+   "t": "Woolworths warns of Everyday Rewards hack, no ransom demand yet",
+   "site": "AFR",
+   "when": "4 Dec 2026",
+   "short": "AFR, 4 Dec",
+   "href": "https://www.afr.com/companies/retail/woolworths-warns-of-everyday-rewards-hack-no-ransom-demand-yet-20261204-p61jxi"
+  },
+  "abcDarkweb": {
+   "t": "Hackers advertise personal data of 10.3 million Woolworths customers on dark web",
+   "site": "ABC News",
+   "when": "7 Dec 2026, 12:49pm NZDT",
+   "short": "ABC, 7 Dec",
+   "href": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+  },
+  "wowUpdate": {
+   "t": "An update on our online services",
+   "site": "Woolworths Group",
+   "when": "8 Dec 2026",
+   "short": "Woolworths Group",
+   "href": "https://www.woolworthsgroup.com.au/au/en/media/latest-news/2026/an-update-on-our-online-services.html"
+  },
+  "sbsKrimco": {
+   "t": "Woolworths' cyber woes deepen as outage threatens $4 million in daily losses",
+   "site": "SBS News (AAP)",
+   "when": "8 Dec 2026",
+   "short": "SBS, 8 Dec",
+   "href": "https://www.sbs.com.au/news/article/woolworths-second-cyber-strike-triggers-warnings-of-far-more-targeted-personal-attacks/nxwafg8lz"
+  },
+  "smhFallout": {
+   "t": "Spiralling Woolworths hack fallout hits stores, phones down, systems offline",
+   "site": "Sydney Morning Herald",
+   "when": "9 Dec 2026",
+   "short": "SMH, 9 Dec",
+   "href": "https://www.smh.com.au/business/consumer-affairs/spiralling-woolworths-hack-fallout-hits-stores-phones-down-systems-offline-20261209-p61kvf.html"
+  },
+  "heraldDC": {
+   "t": "Woolworths cyber attack suspends deliveries from three distribution centres",
+   "site": "NZ Herald",
+   "when": "8 Dec 2026, 9:28pm NZDT",
+   "short": "NZ Herald, 8 Dec 9:28pm",
+   "href": "https://www.nzherald.co.nz/business/companies/retail/woolworths-cyber-attack-suspends-deliveries-from-three-distribution-centres/premium/ZRBPEM5S7FHQBHM2WX45R6RF7Y/"
+  },
+  "nzet": {
+   "t": "Woolworths NZ cyberattack: delivery centres suspended (Chinese-language)",
+   "site": "NZ Economic Times",
+   "when": "9 Dec 2026",
+   "short": "NZ Economic Times, 9 Dec",
+   "href": "https://www.nzet.nz/woolworths-nz-cyberattack-delivery-centres-suspended/"
+  },
+  "supNews": {
+   "t": "WWNZ Managing Director provides service update",
+   "site": "Supermarket News",
+   "when": "10 Dec 2026",
+   "short": "Supermarket News",
+   "href": "https://supermarketnews.co.nz/news/woolworths/wwnz-managing-director-provides-service-update/"
+  },
+  "stuffKnow": {
+   "t": "Woolworths cyber attack: What we know and what we still don't",
+   "site": "Stuff",
+   "when": "9 Dec 2026, 11:59am NZDT",
+   "short": "Stuff, 9 Dec 11:59am",
+   "href": "https://www.stuff.co.nz/nz-news/361069180/woolworths-cyber-attack-what-we-know-and-what-we-still-dont"
+  },
+  "stuffCeo": {
+   "t": "Woolworths CEO says 'no timeframe' for getting systems back online",
+   "site": "Stuff",
+   "when": "9 Dec 2026",
+   "short": "Stuff, 9 Dec",
+   "href": "https://www.stuff.co.nz/nz-news/361068830/woolworths-website-still-down-existing-grocery-orders-cannot-be-fulfilled"
+  },
+  "stuffPrivacy": {
+   "t": "Privacy watchdog working with Woolworths as questions over Kiwi data mount",
+   "site": "Stuff",
+   "when": "9 Dec 2026, 6:27pm NZDT",
+   "short": "Stuff, 9 Dec 6:27pm",
+   "href": "https://www.stuff.co.nz/nz-news/361069462/privacy-watchdog-working-woolworths-questions-over-kiwi-data-mount"
+  },
+  "abcTwu": {
+   "t": "Woolworths distribution centres processing orders manually after hack shutdown, union claims",
+   "site": "ABC News",
+   "when": "9 Dec 2026, 1:27pm NZDT",
+   "short": "ABC, 9 Dec",
+   "href": "https://www.abc.net.au/news/2026-12-09/woolworths-hack-distribution-centres-manual-system-stock-shelves/107478474"
+  },
+  "twu": {
+   "t": "Workers must be protected as Woolworths outage impacts supply chains",
+   "site": "Transport Workers' Union",
+   "when": "9 Dec 2026",
+   "short": "TWU",
+   "href": "https://www.twu.com.au/press/workers-must-be-protected-as-woolworths-outage-impacts-supply-chains/"
+  },
+  "heraldCeo": {
+   "t": "Woolworths cyber attack: CEO Amanda Bardwell addresses media as disruption continues",
+   "site": "NZ Herald",
+   "when": "9 Dec 2026, 5:30am NZDT",
+   "short": "NZ Herald, 9 Dec",
+   "href": "https://www.nzherald.co.nz/nz/woolworths-cyber-attack-ceo-amanda-bardwell-addresses-media-as-disruption-continues/2LM267HJZFAPNANKPPGDDIZFO4/"
+  },
+  "burke": {
+   "t": "Press conference, Sydney (transcript)",
+   "site": "Minister for Home Affairs, Tony Burke",
+   "when": "9 Dec 2026",
+   "short": "Minister Burke transcript",
+   "href": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/press-conference-sydney-09122026.aspx"
+  },
+  "rnzKnow": {
+   "t": "What we know so far about the Woolworths cyber attack",
+   "site": "RNZ",
+   "when": "10 Dec 2026, 10:23am NZDT",
+   "short": "RNZ, 10 Dec 10:23am",
+   "href": "https://www.rnz.co.nz/news/business/3135547/what-we-know-so-far-about-the-woolworths-cyber-attack"
+  },
+  "rnzReeling": {
+   "t": "Customers, staff, suppliers reeling from Woolworths attack",
+   "site": "RNZ",
+   "when": "10 Dec 2026, 1:02pm NZDT",
+   "short": "RNZ, 10 Dec 1:02pm",
+   "href": "https://www.rnz.co.nz/news/business/3140630/customers-staff-suppliers-reeling-from-woolworths-attack"
+  },
+  "rnzBriefing": {
+   "t": "Public sector bosses called to emergency briefing over growing cyber threats",
+   "site": "RNZ",
+   "when": "10 Dec 2026, 11:51am NZDT",
+   "short": "RNZ, 10 Dec 11:51am",
+   "href": "https://www.rnz.co.nz/news/politics/3138062/public-sector-bosses-called-to-emergency-briefing-over-growing-cyber-threats"
+  },
+  "oneNews": {
+   "t": "Woolworths website, app remain offline after being shut over cyber threat",
+   "site": "1News",
+   "when": "9 Dec 2026",
+   "short": "1News, 9 Dec",
+   "href": "https://www.1news.co.nz/2026/12/09/woolworths-website-app-remain-offline-after-being-shut-over-cyber-threat/"
+  },
+  "rnzMedia": {
+   "t": "Explainer: what's behind all the cyber attacks on NZ media",
+   "site": "RNZ",
+   "when": "8 Dec 2026",
+   "short": "RNZ explainer",
+   "href": "https://www.rnz.co.nz/news/business_media/3078617/explainer-what-s-behind-all-the-cyber-hack-attacks-on-nz-media"
+  },
+  "rnzMfat": {
+   "t": "MFAT hit by cyber attack",
+   "site": "RNZ",
+   "when": "2 Dec 2026",
+   "short": "RNZ, MFAT",
+   "href": "https://www.rnz.co.nz/news/politics/2957174/mfat-hit-by-cyber-attack"
+  },
+  "abcScam": {
+   "t": "Woolworths shoppers get scam emails after cyber attack",
+   "site": "ABC News",
+   "when": "10 Dec 2026, 7:00am NZDT",
+   "short": "ABC, 10 Dec (scams)",
+   "href": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208"
+  },
+  "abcLive10": {
+   "t": "Australia cyber attacks live updates: Woolworths, NAB investigate as online services remain disrupted",
+   "site": "ABC News",
+   "when": "10 Dec 2026",
+   "short": "ABC live blog, 10 Dec",
+   "href": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+  },
+  "edv": {
+   "t": "Third party service provider cyber incident (ASX announcement)",
+   "site": "Endeavour Group",
+   "when": "10 Dec 2026",
+   "short": "Endeavour ASX announcement",
+   "href": "https://announcements.asx.com.au/asxpdf/20261210/pdf/077phyf9nbjsc8.pdf"
+  },
+  "west": {
+   "t": "Woolworths shuts down online shopping as it investigates further cyber security incident",
+   "site": "The West Australian",
+   "when": "Dec 2026",
+   "short": "The West Australian",
+   "href": "https://thewest.com.au/business/retail/woolworths-shuts-down-online-shopping-as-it-investigates-further-cyber-security-incident-c-23268796"
+  },
+  "eftm": {
+   "t": "Woolworths could be offline for 7 days, CEO gives no sense of restoration soon",
+   "site": "EFTM",
+   "when": "9 Dec 2026",
+   "short": "EFTM, 9 Dec",
+   "href": "https://eftm.com/2026/12/woolworths-could-be-offline-for-7-days-ceo-gives-no-sense-of-restoration-soon-284713"
+  },
+  "afrSuppliers": {
+   "t": "Woolworths reassures suppliers as truckloads of goods turned away",
+   "site": "AFR",
+   "when": "10 Dec 2026, 9:28am AEDT (11:28am NZDT)",
+   "short": "AFR, 10 Dec",
+   "href": "https://www.afr.com/companies/retail/woolworths-reassures-suppliers-on-payment-online-shopping-still-down-20261210-p61lao"
+  },
+  "post": {
+   "t": "Woolworths website still offline after 'unprecedented' cyber attack",
+   "site": "The Post",
+   "when": "Page dated 8 Dec 2026, 5:00pm; text refers to Wednesday 9 Dec",
+   "short": "The Post",
+   "href": "https://www.thepost.co.nz/business/361131627/woolworths-online-shopping-and-rewards-scheme-remain-offline-after-cyber-incident"
+  },
+  "rdChch": {
+   "t": "Reddit comment: Christchurch ambient DC (unverified)",
+   "site": "r/woolworths",
+   "when": "9 Dec 2026, 9:33pm NZDT · unverified",
+   "short": "Reddit, r/woolworths",
+   "unv": 1,
+   "href": "https://www.reddit.com/r/woolworths/comments/1ygde7q/_/19turkj9nx61t/"
+  },
+  "rdPen": {
+   "t": "Reddit comment: pen-and-paper supplier orders (unverified, second-hand)",
+   "site": "r/auckland",
+   "when": "10 Dec 2026, 8:01am NZDT · unverified",
+   "short": "Reddit, r/auckland",
+   "unv": 1,
+   "href": "https://www.reddit.com/r/auckland/comments/1ygjmr8/_/19tvjlja6w128/"
+  },
+  "rdSupplier": {
+   "t": "Reddit comment: Australian supplier, manual orders (unverified)",
+   "site": "r/woolworths",
+   "when": "Dec 2026 · unverified",
+   "short": "Reddit, r/woolworths (supplier)",
+   "unv": 1,
+   "href": "https://www.reddit.com/r/woolworths/comments/1ygltol/_/19tv2kylgkpk0/"
+  },
+  "rdDcWorker": {
+   "t": "Reddit comment: Australian DC worker, pick lists (unverified)",
+   "site": "r/woolworths",
+   "when": "Dec 2026 · unverified",
+   "short": "Reddit, r/woolworths (DC worker)",
+   "unv": 1,
+   "href": "https://www.reddit.com/r/woolworths/comments/1ygltol/_/19tv5y193pisg/"
+  },
+  "rd30min": {
+   "t": "Reddit comment: systems to resume within 30 minutes (unverified)",
+   "site": "r/woolworths",
+   "when": "10 Dec 2026, 10:13am NZDT · unverified",
+   "short": "Reddit, r/woolworths (30 min)",
+   "unv": 1,
+   "href": "https://www.reddit.com/r/woolworths/comments/1yh00a4/how_long_till_everything_comes_back_on_line_after/19tvphnnfhhc1/"
+  },
+  "xStore": {
+   "t": "X post by an Australian store worker (unverified)",
+   "site": "X (@SirChudington)",
+   "when": "Dec 2026 · unverified",
+   "short": "X post",
+   "unv": 1,
+   "href": "https://x.com/SirChudington/status/2130674048388804995"
+  },
+  "xEdv": {
+   "t": "X post relaying the Endeavour ASX announcement",
+   "site": "X (@FirstSquawk)",
+   "when": "10 Dec 2026, 12:00pm NZDT",
+   "short": "X post",
+   "href": "https://x.com/FirstSquawk/status/2130799872463008208"
+  }
+ }
+}

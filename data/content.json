@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 10 December 2026, 1:49pm (NZDT)",
-  "updated_iso": "2026-12-10T13:49+13:00",
+  "updated": "Thursday 10 December 2026, 6:52pm (NZDT)",
+  "updated_iso": "2026-12-10T18:52+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -48,6 +48,17 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-10",
+   "stamp": "Thu 10 Dec, evening NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "ABC reports Australia's Home Affairs Minister Tony Burke said there is no single source behind the attacks on Woolworths, Australia Post and NAB, and that the Australian Signals Directorate holds significant information about the alleged hackers but will not disclose it. The Guardian reports a law firm has flagged a possible class action over the Woolworths breach. Woolworths still has no timeframe to restore online platforms. Nothing new found for NZ stores, NZ distribution centres or NZ supplier deliveries.",
+   "src": [
+    "abcBurke10",
+    "guardLive10"
+   ]
+  },
   {
    "when": "2026-12-10",
    "stamp": "Thu 10 Dec, 1:02pm NZDT",
@@ -820,6 +831,20 @@
    "when": "10 Dec 2026, 12:00pm NZDT",
    "short": "X post",
    "href": "https://x.com/FirstSquawk/status/2130799872463008208"
+  },
+  "guardLive10": {
+   "t": "Guardian live blog: law firm flags class action over Woolworths breach",
+   "site": "The Guardian",
+   "when": "10 Dec 2026",
+   "short": "Guardian live",
+   "href": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks"
+  },
+  "abcBurke10": {
+   "t": "ABC live: Burke says no single source behind Woolworths, Australia Post and NAB attacks",
+   "site": "ABC News",
+   "when": "10 Dec 2026",
+   "short": "ABC live",
+   "href": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
   }
  }
 }

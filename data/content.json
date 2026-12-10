@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 10 December 2026, 9:00pm (NZDT)",
-  "updated_iso": "2026-12-10T21:00+13:00",
+  "updated": "Thursday 10 December 2026, 10:56pm (NZDT)",
+  "updated_iso": "2026-12-10T22:56+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -48,6 +48,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-10",
+   "stamp": "Thu 10 Dec, 9:14pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "ABC quotes Woolworths' latest update: its supply chain teams have restored a number of local systems, put manual workarounds in place where needed and made temporary adjustments to delivery schedules, and some sections of distribution centres may be more affected than others. Woolworths and BIG W websites and apps remain offline, home delivery and Direct to Boot are unavailable, all online orders are being refunded, and stores stay open for EFTPOS, card and cash. Unverified: a social media poster with no stated role claims no milk and many bare shelves at one Australian store. Nothing new found for NZ stores, NZ distribution centres or NZ supplier deliveries.",
+   "src": [
+    "abcSupply10"
+   ]
+  },
   {
    "when": "2026-12-10",
    "stamp": "Thu 10 Dec, evening NZDT (Australia)",
@@ -841,6 +851,13 @@
   },
   "abcBurke10": {
    "t": "ABC live: Burke says no single source behind Woolworths, Australia Post and NAB attacks",
+   "site": "ABC News",
+   "when": "10 Dec 2026",
+   "short": "ABC live",
+   "href": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+  },
+  "abcSupply10": {
+   "t": "ABC live: Woolworths restores some supply chain systems, online still down",
    "site": "ABC News",
    "when": "10 Dec 2026",
    "short": "ABC live",

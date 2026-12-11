@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Friday 11 December 2026, 4:56pm (NZDT)",
-  "updated_iso": "2026-12-11T16:56+13:00",
+  "updated": "Friday 11 December 2026, 7:00pm (NZDT)",
+  "updated_iso": "2026-12-11T19:00+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -48,6 +48,17 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-11",
+   "stamp": "Fri 11 Dec, 6:55pm NZDT",
+   "tag": "Confirmed",
+   "cls": "confirmed",
+   "text": "No new official update since the last check: online shopping, the app and Everyday Rewards online services remain offline with no restore date. The Post reports Woolworths NZ managing director Sally Copland said on RNZ that the company still does not understand a lot about the attack, could not confirm whether malware remains in its systems, could not say whether NZ customers' personal information was compromised, and would not comment on whether a ransom was paid. She said NZ stores are getting deliveries every day, though capacity has been reduced. The Prime Minister told businesses and the public to stay vigilant and directed the NCSC to issue updated advice. Unverified (Australia): one social media poster with no stated role claims empty shelves and handwritten tickets at an Australian store, while another claims full shelves at a different one. No first-hand NZ supplier, driver or store-staff reports of deliveries or empty shelves found on X or Reddit this run.",
+   "src": [
+    "postVigilant",
+    "xAuShelves"
+   ]
+  },
   {
    "when": "2026-12-11",
    "stamp": "Fri 11 Dec, 4:55pm NZDT (Australia)",
@@ -602,7 +613,9 @@
   "rd30min",
   "rdSupplier",
   "rdDcWorker",
-  "xStore"
+  "xStore",
+  "postVigilant",
+  "xAuShelves"
  ],
  "sources": {
   "heraldBreach": {
@@ -904,6 +917,20 @@
    "when": "11 Dec 2026, 12:42pm AEDT",
    "short": "The Age",
    "href": "https://www.theage.com.au/business/companies/cyberattacks-hitting-economy-as-woolworths-flags-thin-stock-20261211-p61llp.html"
+  },
+  "postVigilant": {
+   "t": "Still no recovery timetable for Woolworths as PM asks Kiwis to be 'vigilant'",
+   "site": "The Post",
+   "when": "Fri 11 Dec, 12:02am NZDT",
+   "short": "The Post",
+   "href": "https://www.thepost.co.nz/business/361133990/still-no-recovery-timetable-woolworths-pm-asks-kiwis-be-vigilant"
+  },
+  "xAuShelves": {
+   "t": "Social media post from a visitor to an Australian store (no stated role)",
+   "site": "X",
+   "when": "Fri 11 Dec, 4:44pm NZDT",
+   "short": "X post (Australia)",
+   "href": "https://x.com/i/status/2131233599152431326"
   }
  }
 }

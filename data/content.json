@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Friday 11 December 2026, 2:52pm (NZDT)",
-  "updated_iso": "2026-12-11T14:52+13:00",
+  "updated": "Friday 11 December 2026, 4:56pm (NZDT)",
+  "updated_iso": "2026-12-11T16:56+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -48,6 +48,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-11",
+   "stamp": "Fri 11 Dec, 4:55pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "The Age reports Woolworths Australia warehouses have sharply limited or suspended supplier deliveries while stock is processed manually, with shortages of baked goods, juices, salads, ready meals and sandwiches at multiple Sydney Woolworths Metro stores its reporters visited (larger supermarkets were better stocked). A Woolworths spokesman said it is moving increased volumes each day, more local supply-chain systems are being restored, and trucks are being redirected to match demand. Inside Retail reports Woolworths saying it completed 1500 deliveries to more than 1000 stores in 24 hours (headline and snippet only; page not opened). Online shopping, apps and home delivery are still offline with no restore date. Nothing new found for NZ stores, NZ distribution centres or NZ supplier deliveries, and no first-hand NZ supplier, driver or staff posts found.",
+   "src": [
+    "age1112"
+   ]
+  },
   {
    "when": "2026-12-11",
    "stamp": "Fri 11 Dec, 10:52am NZDT",
@@ -887,6 +897,13 @@
    "when": "11 Dec 2026",
    "short": "Supermarket News",
    "href": "https://supermarketnews.co.nz/news/woolworths/woolworths-distribution-affected-by-cyberattack/"
+  },
+  "age1112": {
+   "t": "Albanese to demand AI bosses fight worldwide cyberattack surge (includes Woolworths stock comments)",
+   "site": "The Age",
+   "when": "11 Dec 2026, 12:42pm AEDT",
+   "short": "The Age",
+   "href": "https://www.theage.com.au/business/companies/cyberattacks-hitting-economy-as-woolworths-flags-thin-stock-20261211-p61llp.html"
   }
  }
 }

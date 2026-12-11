@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Saturday 12 December 2026, 6:57am (NZDT)",
-  "updated_iso": "2026-12-12T06:57+13:00",
+  "updated": "Saturday 12 December 2026, 6:58am (NZDT)",
+  "updated_iso": "2026-12-12T06:58+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -53,7 +53,7 @@
    "stamp": "Sat 12 Dec, 7:05am NZDT",
    "tag": "Reported",
    "cls": "reported",
-   "text": "RNZ (published Fri 11 Dec, 5:02pm NZDT) quotes an investment analyst estimating the online shutdown could put roughly A\$28 million (NZ\$34m) of daily sales at risk, with online about 18% of Woolworths' sales; the NZ\$145 million headline is an outside analyst estimate, not a Woolworths figure. Woolworths NZ repeats that it has spoken with the NCSC and Privacy Commissioner, the incident is under criminal investigation, and it will restore services only when safe. No restore date, no confirmed ransomware, and no new first-hand NZ shelf or delivery reports found this check.",
+   "text": "RNZ (published Fri 11 Dec, 5:02pm NZDT) quotes an investment analyst estimating the online shutdown could put roughly A$28 million (NZ$34m) of daily sales at risk, with online about 18% of Woolworths' sales; the NZ$145 million headline is an outside analyst estimate, not a Woolworths figure. Woolworths NZ repeats that it has spoken with the NCSC and Privacy Commissioner, the incident is under criminal investigation, and it will restore services only when safe. No restore date, no confirmed ransomware, and no new first-hand NZ shelf or delivery reports found this check.",
    "src": [
     "rnz145"
    ]
@@ -918,7 +918,7 @@
    "href": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
   },
   "rnz145": {
-   "t": "Woolworths' online closure 'could cost it \$145 million'",
+   "t": "Woolworths' online closure 'could cost it $145 million'",
    "site": "RNZ",
    "when": "Fri 11 Dec, 5:02pm NZDT",
    "short": "RNZ",

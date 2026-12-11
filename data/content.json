@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Friday 11 December 2026, 12:59pm (NZDT)",
-  "updated_iso": "2026-12-11T12:59+13:00",
+  "updated": "Friday 11 December 2026, 1:00pm (NZDT)",
+  "updated_iso": "2026-12-11T13:00+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -53,7 +53,7 @@
    "stamp": "Fri 11 Dec, 10:52am NZDT",
    "tag": "Confirmed",
    "cls": "confirmed",
-   "text": "Woolworths NZ managing director Sally Copland said the incident is under criminal investigation so the company cannot comment further, that online services will only return once they can be restored safely and securely, and that the NCSC and Privacy Commissioner have been contacted. Supermarket News reports Woolworths NZ saying the incident has affected some distribution network systems and deliveries scheduled for a number of distribution centres, but that stores are receiving stock and all remain open. Member Prices are available to all customers. RNZ quotes an investment analyst estimating the online shutdown could cost Woolworths about A\\$120m in lost revenue over a week (analyst estimate, not a company figure). Nothing new found from supplier, driver or store-staff posts about NZ deliveries or empty shelves.",
+   "text": "Woolworths NZ managing director Sally Copland said the incident is under criminal investigation so the company cannot comment further, that online services will only return once they can be restored safely and securely, and that the NCSC and Privacy Commissioner have been contacted. Supermarket News reports Woolworths NZ saying the incident has affected some distribution network systems and deliveries scheduled for a number of distribution centres, but that stores are receiving stock and all remain open. Member Prices are available to all customers. RNZ quotes an investment analyst estimating the online shutdown could cost Woolworths about A$120m in lost revenue over a week (analyst estimate, not a company figure). Nothing new found from supplier, driver or store-staff posts about NZ deliveries or empty shelves.",
    "src": [
     "rnz145",
     "snzDist11"
@@ -875,7 +875,7 @@
    "href": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
   },
   "rnz145": {
-   "t": "Woolworths' online closure 'could cost it \$145 million'",
+   "t": "Woolworths' online closure 'could cost it $145 million'",
    "site": "RNZ",
    "when": "11 Dec 2026",
    "short": "RNZ",

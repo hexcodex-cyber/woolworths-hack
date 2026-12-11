@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Friday 11 December 2026, 7:00pm (NZDT)",
-  "updated_iso": "2026-12-11T19:00+13:00",
+  "updated": "Friday 11 December 2026, 9:00pm (NZDT)",
+  "updated_iso": "2026-12-11T21:00+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -48,6 +48,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-11",
+   "stamp": "Fri 11 Dec, 9:00pm NZDT (Australia)",
+   "tag": "Reported",
+   "cls": "reported",
+   "text": "ABC reports Woolworths Australia said it is aware some stores in Queensland, South Australia and the Northern Territory have temporary gaps in supply of some groceries, that stock is flowing into stores seven days a week including rural and regional areas, and that online shopping and Everyday Rewards services (other than earning points by scanning a card) remain offline. ABC reporters photographed empty aisles in regional NSW and Victoria, mostly perishables such as fruit and vegetables. A Western Australian strawberry grower told ABC supplier orders could not be filled and he was selling at below-market rates, estimating about A$50,000 lost income this week (a first-hand supplier account, Australia). The Guardian also reports, from internal documents, that the impact is wider than disclosed, including CCTV and hot-chicken checks (not independently checked here). No new NZ-specific official update or first-hand NZ shelf or delivery report found this run.",
+   "src": [
+    "abcLive11"
+   ]
+  },
   {
    "when": "2026-12-11",
    "stamp": "Fri 11 Dec, 6:55pm NZDT",
@@ -931,6 +941,13 @@
    "when": "Fri 11 Dec, 4:44pm NZDT",
    "short": "X post (Australia)",
    "href": "https://x.com/i/status/2131233599152431326"
+  },
+  "abcLive11": {
+   "t": "ABC live: Woolworths aware of supply gaps in Qld, SA and NT; supplier says order cancellations cost him income",
+   "site": "ABC News",
+   "when": "Fri 11 Dec, 5:03pm-5:39pm AEDT (about 7:03pm-7:39pm NZDT)",
+   "short": "ABC live",
+   "href": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
   }
  }
 }

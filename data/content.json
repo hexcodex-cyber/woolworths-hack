@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Saturday 12 December 2026, 2:55pm (NZDT)",
-  "updated_iso": "2026-12-12T14:55+13:00",
+  "updated": "Saturday 12 December 2026, 4:58pm (NZDT)",
+  "updated_iso": "2026-12-12T16:58+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -48,6 +48,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-12",
+   "stamp": "Sat 12 Dec, 3:24pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "Brisbane Times reports Woolworths Australia confirmed on Saturday that Everyday Rewards points can again be redeemed in store, and that all its distribution centres nationwide are receiving and dispatching at least some stock. A spokesman said every store (more than 1000) received at least one delivery in the last 24 hours, gaps are most severe in Queensland, South Australia and the Northern Territory, and deliveries are increasing. The reporter found varying stock in Sydney stores, with some gaps in Melbourne. Online shopping remains offline. This is an Australian report: nothing found says whether the NZ distribution centres or NZ online services have changed, and no first-hand NZ supplier, driver or staff posts were found this check.",
+   "src": [
+    "bt1212"
+   ]
+  },
   {
    "when": "2026-12-12",
    "stamp": "Sat 12 Dec, 7:05am NZDT",
@@ -958,6 +968,13 @@
    "when": "Fri 11 Dec, 5:03pm-5:39pm AEDT (about 7:03pm-7:39pm NZDT)",
    "short": "ABC live",
    "href": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+  },
+  "bt1212": {
+   "t": "Woolworths restores Everyday Rewards spending as political fight erupts over hacking",
+   "site": "Brisbane Times",
+   "when": "12 Dec 2026, 1:24pm AEDT (3:24pm NZDT)",
+   "short": "Brisbane Times",
+   "href": "https://www.brisbanetimes.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html"
   }
  }
 }

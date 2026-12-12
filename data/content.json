@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Saturday 12 December 2026, 8:54pm (NZDT)",
-  "updated_iso": "2026-12-12T20:54+13:00",
+  "updated": "Saturday 12 December 2026, 10:57pm (NZDT)",
+  "updated_iso": "2026-12-12T22:57+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-12",
+   "stamp": "Sat 12 Dec, 8:09pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "ABC reports Woolworths Australia stores in Victoria, Queensland, South Australia and the Northern Territory had empty shelves on Saturday, and that internal documents show the national distribution centre at Mulgrave (Melbourne) was affected, with other Melbourne centres running slowly. The ABC understands it could be several days before the supply chain is at full capacity. Woolworths says the gaps are temporary and deliveries to stores increased on Saturday compared with Friday. Separately, Australian Pork Limited told members Woolworths asked producers to cut pig deliveries by about 50% while systems are fixed (unverified by Woolworths in the article). Everyday Rewards points can be spent in store; points earned between 3pm Tuesday and 6am Saturday will be added after systems are restored.",
+   "src": [
+    "abc1212pork"
+   ]
+  },
   {
    "when": "2026-12-12",
    "stamp": "Sat 12 Dec, about 6:55pm NZDT check (article time as published: late 11 Dec to 12 Dec)",
@@ -993,6 +1003,13 @@
    "when": "Published as 11 Dec 2026, 10:42pm (as shown on the page); NZ Herald version dated 12 Dec 2026",
    "short": "Stuff",
    "href": "https://www.stuff.co.nz/nz-news/361070365/woolworths-shoppers-can-redeem-everyday-rewards-vouchers-store-despite-outage"
+  },
+  "abc1212pork": {
+   "t": "Woolworths hit by supply shortages as pork deliveries slashed, Everyday Rewards points return for customers",
+   "site": "ABC News",
+   "when": "12 Dec 2026, 6:09pm AEDT (8:09pm NZDT)",
+   "short": "ABC News",
+   "href": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
   }
  }
 }

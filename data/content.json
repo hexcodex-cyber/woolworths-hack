@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Sunday 13 December 2026, 10:51am (NZDT)",
-  "updated_iso": "2026-12-13T10:51+13:00",
+  "updated": "Sunday 13 December 2026, 12:57pm (NZDT)",
+  "updated_iso": "2026-12-13T12:57+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-13",
+   "stamp": "Sun 13 Dec, 12:56pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "The Guardian reports a Woolworths Australia statement on Sunday morning saying supply shortages will be most pronounced in Queensland, because the Brisbane distribution centre is slow to ramp up. Red meat supply to Victoria, NSW and South Australia is improving as local systems come back. Woolworths says thin shelves are temporary and more stock is on the way. From Sunday, WISH, Simply Groceries, Essentials and BIG W gift cards can be used in store; Everyday Rewards dollars can be redeemed, but the Everyday Rewards app and website remain offline. No new NZ-specific change was found in this check.",
+   "src": [
+    "guardian1213"
+   ]
+  },
   {
    "when": "2026-12-12",
    "stamp": "Sat 12 Dec, 8:09pm NZDT (Australia)",
@@ -1010,6 +1020,13 @@
    "when": "12 Dec 2026, 6:09pm AEDT (8:09pm NZDT)",
    "short": "ABC News",
    "href": "https://www.abc.net.au/news/2026-12-12/woolworths-hack-impacts-supply-everyday-rewards-points-back/107492774"
+  },
+  "guardian1213": {
+   "t": "Woolworths warns of pre-Christmas produce 'gaps' as fallout from cyber-attacks continues",
+   "site": "The Guardian",
+   "when": "13 Dec 2026, 12:16pm NZDT",
+   "short": "The Guardian",
+   "href": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
   }
  }
 }

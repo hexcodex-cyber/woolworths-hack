@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Saturday 12 December 2026, 4:58pm (NZDT)",
-  "updated_iso": "2026-12-12T16:58+13:00",
+  "updated": "Saturday 12 December 2026, 6:56pm (NZDT)",
+  "updated_iso": "2026-12-12T18:56+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -13,8 +13,9 @@
    "label": "NZ stores",
    "state": "Open",
    "cls": "confirmed",
-   "note": "EFTPOS, cards and cash working; FreshChoice delivery available",
+   "note": "EFTPOS, cards and cash working; Everyday Rewards vouchers redeemable in store from Sat 12 Dec",
    "src": [
+    "stuffVouchers",
     "oneNews"
    ]
   },
@@ -48,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-12",
+   "stamp": "Sat 12 Dec, about 6:55pm NZDT check (article time as published: late 11 Dec to 12 Dec)",
+   "tag": "Confirmed",
+   "cls": "confirmed",
+   "text": "Stuff and the NZ Herald report that Woolworths NZ said in a Saturday update that, while the Everyday Rewards app and website remain offline, shoppers can use a physical card or a digital card in Apple or Google Wallet to earn points and can now redeem Everyday Rewards vouchers in store. Delivery Saver subscribers will be emailed a refund of their latest monthly fee or a renewal-date adjustment, and no further payments will be taken until online shopping returns. Online shopping is still unavailable with no restore date, and pharmacies are operating. Woolworths NZ's support line for customers needing extra help is 0800 40 40 40. Nothing new found on NZ distribution centre deliveries, ransomware confirmation, or first-hand NZ supplier, driver or staff reports of empty shelves.",
+   "src": [
+    "stuffVouchers"
+   ]
+  },
   {
    "when": "2026-12-12",
    "stamp": "Sat 12 Dec, 3:24pm NZDT (Australia)",
@@ -975,6 +986,13 @@
    "when": "12 Dec 2026, 1:24pm AEDT (3:24pm NZDT)",
    "short": "Brisbane Times",
    "href": "https://www.brisbanetimes.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html"
+  },
+  "stuffVouchers": {
+   "t": "Woolworths shoppers can redeem Everyday Rewards vouchers in store despite outage",
+   "site": "Stuff",
+   "when": "Published as 11 Dec 2026, 10:42pm (as shown on the page); NZ Herald version dated 12 Dec 2026",
+   "short": "Stuff",
+   "href": "https://www.stuff.co.nz/nz-news/361070365/woolworths-shoppers-can-redeem-everyday-rewards-vouchers-store-despite-outage"
   }
  }
 }

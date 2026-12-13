@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Sunday 13 December 2026, 8:55pm (NZDT)",
-  "updated_iso": "2026-12-13T20:55+13:00",
+  "updated": "Sunday 13 December 2026, 10:52pm (NZDT)",
+  "updated_iso": "2026-12-13T22:52+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-13",
+   "stamp": "Sun 13 Dec, 2:23pm NZDT (NZ)",
+   "tag": "Confirmed (NZ)",
+   "cls": "confirmed",
+   "text": "1News reports a Woolworths NZ statement from managing director Sally Copland: stock may \"look different depending on when a customer visits a store\", additional stock is coming through where needed, manual processes are in place across the supply chain and in stores, and all NZ stores remain open. The company gave no restore timeline for online shopping or the app. No NZ distribution-centre resumption was announced in this statement.",
+   "src": [
+    "news1_1213look"
+   ]
+  },
   {
    "when": "2026-12-13",
    "stamp": "Sun 13 Dec, about 2:55pm NZDT (NZ)",
@@ -1044,6 +1054,13 @@
    "when": "13 Dec 2026, afternoon NZDT (article said '28 mins ago' at fetch)",
    "short": "1News",
    "href": "https://www.1news.co.nz/2026/12/13/supermarket-council-reassures-shoppers-amid-outage-concerns/"
+  },
+  "news1_1213look": {
+   "t": "Woolworths says some stock will 'look different' amid shortage concerns",
+   "site": "1News",
+   "when": "13 Dec 2026, 2:23pm NZDT",
+   "short": "1News",
+   "href": "https://www.1news.co.nz/2026/12/13/woolworths-says-some-stock-will-look-different-amid-shortage-concerns/"
   }
  }
 }

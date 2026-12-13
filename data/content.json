@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Sunday 13 December 2026, 12:57pm (NZDT)",
-  "updated_iso": "2026-12-13T12:57+13:00",
+  "updated": "Sunday 13 December 2026, 2:54pm (NZDT)",
+  "updated_iso": "2026-12-13T14:54+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-13",
+   "stamp": "Sun 13 Dec, about 2:55pm NZDT (NZ)",
+   "tag": "Reported (NZ)",
+   "cls": "reported",
+   "text": "1News reports the NZ Food & Grocery Council says suppliers have contingency plans and expects food availability to be maintained, noting NZ has handled disruptions before. The council says it cannot speak for Woolworths NZ, but understands the disruption continues to affect receiving product through distribution centres, and that Woolworths NZ is likely using manual processes. 1News also notes gift cards can be used again from Sunday. This is an industry body's expectation, not a Woolworths NZ statement.",
+   "src": [
+    "news1_1213"
+   ]
+  },
   {
    "when": "2026-12-13",
    "stamp": "Sun 13 Dec, 12:56pm NZDT (Australia)",
@@ -1027,6 +1037,13 @@
    "when": "13 Dec 2026, 12:16pm NZDT",
    "short": "The Guardian",
    "href": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues"
+  },
+  "news1_1213": {
+   "t": "Grocery council reassures shoppers amid outage concerns",
+   "site": "1News",
+   "when": "13 Dec 2026, afternoon NZDT (article said '28 mins ago' at fetch)",
+   "short": "1News",
+   "href": "https://www.1news.co.nz/2026/12/13/supermarket-council-reassures-shoppers-amid-outage-concerns/"
   }
  }
 }

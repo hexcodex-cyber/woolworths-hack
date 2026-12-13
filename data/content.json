@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Monday 14 December 2026, 10:57am (NZDT)",
-  "updated_iso": "2026-12-14T10:57+13:00",
+  "updated": "Monday 14 December 2026, 12:54pm (NZDT)",
+  "updated_iso": "2026-12-14T12:54+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,26 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-14",
+   "stamp": "Mon 14 Dec, around midday NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "Investing.com (Reuters) reports a Woolworths Group statement on Monday that the cyber incident has cut group sales by about A$180 million so far, online shopping remains shut with no timeline, and further sales and earnings impact is expected. South East Queensland, Adelaide and metropolitan Melbourne stores are the worst hit, but all distribution centres remain open and stock is flowing. Shares fell about 2.7% to a two-month low. This concerns Woolworths Australia (the listed group) and does not by itself change anything for NZ shoppers.",
+   "src": [
+    "investing_1214asx"
+   ]
+  },
+  {
+   "when": "2026-12-14",
+   "stamp": "Mon 14 Dec, 11:02am NZDT (NZ)",
+   "tag": "Confirmed (NZ)",
+   "cls": "confirmed",
+   "text": "RNZ reports Woolworths NZ managing director Sally Copland again apologised, said online shopping (NZ and Australia, shut since 8 December) still has no restore timeframe, all NZ stores are open, members' prices apply to all customers, physical gift cards and Christmas Club savings work in store, and assisted in-store shopping is available (0800 40 40 40). No NZ distribution-centre resumption was announced.",
+   "src": [
+    "rnz_1214checkout"
+   ]
+  },
   {
    "when": "2026-12-13",
    "stamp": "Sun 13 Dec, about 3:53pm NZDT (Australia)",
@@ -1078,6 +1098,20 @@
    "when": "13 Dec 2026, 1:53pm AEDT (3:53pm NZDT)",
    "short": "Nine",
    "href": "https://www.nine.com.au/lifestyle/money/woolworths-cyberattack-subscription-refunds-20261214-p61m43.html"
+  },
+  "investing_1214asx": {
+   "t": "Woolworths says online shopping remains shut after cyberattack, resumption unclear",
+   "site": "Investing.com (Reuters)",
+   "when": "Mon 14 Dec 2026 (NZDT, Australian market hours)",
+   "short": "Investing.com",
+   "href": "https://www.investing.com/news/stock-market-news/woolworths-says-online-shopping-remains-shut-after-cyberattack-resumption-unclear-5084139"
+  },
+  "rnz_1214checkout": {
+   "t": "Woolworths online services still down, changes made at checkouts",
+   "site": "RNZ",
+   "when": "14 Dec 2026, 11:02am NZDT",
+   "short": "RNZ",
+   "href": "https://www.rnz.co.nz/news/business/3201531/woolworths-online-services-still-down-changes-made-at-checkouts"
   }
  }
 }

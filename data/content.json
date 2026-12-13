@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Monday 14 December 2026, 6:56am (NZDT)",
-  "updated_iso": "2026-12-14T06:56+13:00",
+  "updated": "Monday 14 December 2026, 8:57am (NZDT)",
+  "updated_iso": "2026-12-14T08:57+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-13",
+   "stamp": "Sun 13 Dec, about 3:53pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "Nine.com.au reports Woolworths Australia has told Delivery Unlimited subscribers that subscription payments taken while online shopping is unavailable will be refunded, and that some customers say refunds have started arriving. Nine quotes a customer-shared text message; Woolworths had not been confirmed by Nine as giving a refund timeline. No restore date for online shopping was given.",
+   "src": [
+    "nine_1214refund"
+   ]
+  },
   {
    "when": "2026-12-13",
    "stamp": "Sun 13 Dec, 2:23pm NZDT (NZ)",
@@ -1061,6 +1071,13 @@
    "when": "13 Dec 2026, 2:23pm NZDT",
    "short": "1News",
    "href": "https://www.1news.co.nz/2026/12/13/woolworths-says-some-stock-will-look-different-amid-shortage-concerns/"
+  },
+  "nine_1214refund": {
+   "t": "Woolworths’ major update for customers as cyberattack battle continues",
+   "site": "Nine.com.au",
+   "when": "13 Dec 2026, 1:53pm AEDT (3:53pm NZDT)",
+   "short": "Nine",
+   "href": "https://www.nine.com.au/lifestyle/money/woolworths-cyberattack-subscription-refunds-20261214-p61m43.html"
   }
  }
 }

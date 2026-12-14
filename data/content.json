@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Tuesday 15 December 2026, 6:55am (NZDT)",
-  "updated_iso": "2026-12-15T06:55+13:00",
+  "updated": "Tuesday 15 December 2026, 8:53am (NZDT)",
+  "updated_iso": "2026-12-15T08:53+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, morning NZDT (NZ)",
+   "tag": "Reported (NZ)",
+   "cls": "reported",
+   "text": "The Spinoff (a roundup of NZ Herald, RNZ, The Post and 1News reporting) says Woolworths NZ has no estimate for online shopping, has moved more than 1,000 suppliers to manual invoicing, and uses email, spreadsheets and paper for ordering. Commercial director Rod Gibson reportedly said chilled and frozen distribution centres run at pretty good capacity with more direct-to-store deliveries, while ambient centres are more complex, some above and some below normal capacity. Supplier pick-ups remain suspended at the Auckland national, Auckland regional and Christchurch regional centres. Woolworths acknowledges some shelf gaps depending on store and time of day. Mostly a recap of earlier reports; no restore date or ransomware confirmation.",
+   "src": [
+    "spinoff_1215"
+   ]
+  },
   {
    "when": "2026-12-14",
    "stamp": "Mon 14 Dec, around midday NZDT (Australia)",
@@ -1112,6 +1122,13 @@
    "when": "14 Dec 2026, 11:02am NZDT",
    "short": "RNZ",
    "href": "https://www.rnz.co.nz/news/business/3201531/woolworths-online-services-still-down-changes-made-at-checkouts"
+  },
+  "spinoff_1215": {
+   "t": "Gaps on shelves, spreadsheets and paper records: Woolworths’ cyber disruption continues",
+   "site": "The Spinoff",
+   "when": "15 Dec 2026",
+   "short": "The Spinoff",
+   "href": "https://thespinoff.co.nz/business/15-12-2026/gaps-on-shelves-spreadsheets-and-paper-records-woolworths-cyber-disruption-continues"
   }
  }
 }

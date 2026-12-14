@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Tuesday 15 December 2026, 11:01am (NZDT)",
-  "updated_iso": "2026-12-15T11:01+13:00",
+  "updated": "Tuesday 15 December 2026, 12:52pm (NZDT)",
+  "updated_iso": "2026-12-15T12:52+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,27 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 12:29pm NZDT (Australia)",
+   "tag": "Confirmed (Australia)",
+   "cls": "confirmed",
+   "text": "Inghams, Australia's biggest chicken supplier, told the ASX it has withdrawn its FY27 earnings guidance because the Woolworths cyber incidents disrupted orders, production and deliveries, and expects a hit of A$10-20 million to profit before tax for the six months to 31 December. Australian supplier impact only; no NZ supplier has made a similar announcement.",
+   "src": [
+    "inghams_1215asx",
+    "afr_1215inghams"
+   ]
+  },
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 11:15am NZDT (Australia)",
+   "tag": "Confirmed (Australia)",
+   "cls": "confirmed",
+   "text": "ABC reports a Woolworths statement warning of \"a difficult few days\" with gaps in meat, grocery, fruit and vegetables. The worst-affected areas in Australia now include metro Sydney and greater Melbourne as well as south-east Queensland and Adelaide. Woolworths says it is trucking stock from further away (more than 2,400 store deliveries the day before), and online shopping stays offline in Australia and NZ with no timeline. Some Australian suppliers say they had to throw out product and are using an email-based ordering workaround. This statement was about Australia; no new NZ shelf warning.",
+   "src": [
+    "abc_1215difficult"
+   ]
+  },
   {
    "when": "2026-12-15",
    "stamp": "Tue 15 Dec, 8:10am NZDT (NZ)",
@@ -1171,6 +1192,27 @@
    "when": "14 Dec 2026, 4:34pm AEDT (6:34pm NZDT)",
    "short": "Nine.com.au",
    "href": "https://www.nine.com.au/lifestyle/money/woolworths-cyberattack-behind-the-scenes-trevor-long-20261215-p61mg2.html"
+  },
+  "inghams_1215asx": {
+   "t": "Withdrawal of FY27 earnings guidance due to supply chain disruptions (Inghams ASX release)",
+   "site": "ASX",
+   "when": "15 Dec 2026",
+   "short": "Inghams ASX",
+   "href": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vcyp89z1rc9.pdf"
+  },
+  "afr_1215inghams": {
+   "t": "Inghams flags $20m earnings hit from Woolworths disruption",
+   "site": "AFR",
+   "when": "15 Dec 2026, 10:29am AEDT (12:29pm NZDT)",
+   "short": "AFR",
+   "href": "https://www.afr.com/companies/retail/inghams-flags-20m-earnings-hit-from-woolworths-disruption-20261215-p61mi3"
+  },
+  "abc_1215difficult": {
+   "t": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
+   "site": "ABC News",
+   "when": "15 Dec 2026, 9:15am AEDT (11:15am NZDT)",
+   "short": "ABC",
+   "href": "https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080"
   }
  }
 }

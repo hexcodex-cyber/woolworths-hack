@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Tuesday 15 December 2026, 8:53am (NZDT)",
-  "updated_iso": "2026-12-15T08:53+13:00",
+  "updated": "Tuesday 15 December 2026, 11:01am (NZDT)",
+  "updated_iso": "2026-12-15T11:01+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,27 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 8:10am NZDT (NZ)",
+   "tag": "Reported (NZ)",
+   "cls": "reported",
+   "text": "Newstalk ZB says Woolworths NZ is still using manual systems to process supplier orders a week on, during what many suppliers expected to be the biggest order week of the year. Whitestone Cheese chief executive Simon Berry said his company is working around it with pen and paper. Nothing new on restore dates or DC deliveries.",
+   "src": [
+    "zb_1215whitestone"
+   ]
+  },
+  {
+   "when": "2026-12-14",
+   "stamp": "Mon 14 Dec, 5:45pm-6:34pm NZDT (Australia)",
+   "tag": "Analysis (Australia)",
+   "cls": "unverified",
+   "text": "Two Australian analysis pieces, not new facts. The Sydney Morning Herald says neither Woolworths nor the government has said who is behind the attack; one theory in security circles links the \"KrimCo\" forum account (also tied to the Australia Post data) to a nation state, which is speculation and unconfirmed. Nine.com.au quotes a technology commentator saying the long outage is mainly Woolworths' own decision to keep systems offline for containment, not the attackers taking them down.",
+   "src": [
+    "smh_1214who",
+    "nine_1214containment"
+   ]
+  },
   {
    "when": "2026-12-15",
    "stamp": "Tue 15 Dec, morning NZDT (NZ)",
@@ -1129,6 +1150,27 @@
    "when": "15 Dec 2026",
    "short": "The Spinoff",
    "href": "https://thespinoff.co.nz/business/15-12-2026/gaps-on-shelves-spreadsheets-and-paper-records-woolworths-cyber-disruption-continues"
+  },
+  "zb_1215whitestone": {
+   "t": "\"Moved to manual mode\": Suppliers working 'closely' with Woolworths amid ongoing effects of cyber-attack",
+   "site": "Newstalk ZB",
+   "when": "15 Dec 2026, 8:10am NZDT",
+   "short": "Newstalk ZB",
+   "href": "https://www.newstalkzb.co.nz/on-air/mike-hosking-breakfast/audio/simon-berry-whitestone-cheese-ceo-on-the-disruptions-grocery-suppliers-are-facing-due-to-the-woolworths-cyber-attack/"
+  },
+  "smh_1214who": {
+   "t": "Who hacked Woolworths? A country, criminals, or both?",
+   "site": "Sydney Morning Herald",
+   "when": "14 Dec 2026, 3:45pm AEDT (5:45pm NZDT)",
+   "short": "SMH",
+   "href": "https://www.smh.com.au/business/companies/who-hacked-woolworths-a-country-criminals-or-both-20261214-p61ma5.html"
+  },
+  "nine_1214containment": {
+   "t": "There's one very deliberate reason the Woolworths cyberattack is dragging on. Containment",
+   "site": "Nine.com.au",
+   "when": "14 Dec 2026, 4:34pm AEDT (6:34pm NZDT)",
+   "short": "Nine.com.au",
+   "href": "https://www.nine.com.au/lifestyle/money/woolworths-cyberattack-behind-the-scenes-trevor-long-20261215-p61mg2.html"
   }
  }
 }

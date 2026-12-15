@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 10:55am (NZDT)",
-  "updated_iso": "2026-12-16T10:55+13:00",
+  "updated": "Wednesday 16 December 2026, 12:58pm (NZDT)",
+  "updated_iso": "2026-12-16T12:58+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,26 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, 10:46am NZDT (Australia/NZ)",
+   "tag": "Analysis",
+   "cls": "reported",
+   "text": "RNZ republishes ABC reporting in which cybersecurity experts say the length of the outage depends on how deep the attacker got: if high-level admin access or the ability to create their own login tokens was gained, some systems may need rebuilding from scratch, and Woolworths may not yet be sure the attacker is fully out. This is expert opinion, not a Woolworths statement; Woolworths still gives no restore timeline.",
+   "src": [
+    "rnz_1216experts"
+   ]
+  },
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, 9:24am NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "The Sydney Morning Herald, citing the Australian Financial Review, reports Home Affairs Minister Tony Burke told retailers and major suppliers in a closed-door meeting that the Australian Signals Directorate is \"looking at criminal gangs\" over the attacks. No group has been officially named and ransomware is still not confirmed. Prime Minister Anthony Albanese will convene national cabinet next week on cyberattacks and AI. Woolworths says shortages are temporary and that daily stock reaching Australian stores has nearly doubled since last week, with more than 2,600 store deliveries expected on Tuesday; a dairy supplier said it was sending four truckloads of milk a week, down from 22.",
+   "src": [
+    "smh_1216gangs"
+   ]
+  },
   {
    "when": "2026-12-16",
    "stamp": "Wed 16 Dec, 10:12am NZDT (Australia)",
@@ -654,10 +674,11 @@
   ],
   [
    "The attack is ransomware",
-   "Not confirmed by Woolworths",
+   "Not confirmed by Woolworths; Australian minister says ASD is looking at criminal gangs",
    "unknown",
    [
-    "wowUpdate"
+    "wowUpdate",
+    "smh_1216gangs"
    ]
   ],
   [
@@ -1416,6 +1437,20 @@
    "when": "16 Dec 2026, about 9:00am NZDT",
    "short": "AP: shelves empty, NZ data not exposed",
    "href": "https://www.wfmz.com/business/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australia-s-woolworths-grocery-stores/article_d415131b-60c3-5754-b1dc-f354d5c66a74.html"
+  },
+  "rnz_1216experts": {
+   "t": "Experts say severity of Woolworths hack critical to recovery timelines",
+   "site": "RNZ (ABC News)",
+   "when": "16 Dec 2026, 10:46am NZDT",
+   "short": "RNZ/ABC: experts on recovery time",
+   "href": "https://www.rnz.co.nz/news/business/3230158/experts-say-severity-of-woolworths-hack-critical-to-recovery-timelines"
+  },
+  "smh_1216gangs": {
+   "t": "Investigators probing whether 'criminal gangs' are behind Woolworths attacks",
+   "site": "Sydney Morning Herald",
+   "when": "16 Dec 2026, 9:24am NZDT",
+   "short": "SMH: ASD looking at criminal gangs",
+   "href": "https://www.smh.com.au/business/companies/investigators-probing-whether-criminal-gangs-are-behind-woolworths-attacks-20261216-p61mrn.html"
   }
  }
 }

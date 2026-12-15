@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Tuesday 15 December 2026, 4:55pm (NZDT)",
-  "updated_iso": "2026-12-15T16:55+13:00",
+  "updated": "Tuesday 15 December 2026, 6:56pm (NZDT)",
+  "updated_iso": "2026-12-15T18:56+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,26 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 6:00pm NZDT (NZ)",
+   "tag": "Confirmed (NZ)",
+   "cls": "confirmed",
+   "text": "RNZ reports a further statement from Woolworths NZ managing director Sally Copland: staff are manually working around the affected systems, which is taking longer and affecting the range on some shelves, but on the whole fruit and vegetables, chilled and frozen supply is at normal levels. Systems will only be restored \"when it is safe and secure to do so\", with no timeline. RNZ notes reports of some empty shelves at stores around the country. In-store Rewards points and vouchers, Christmas Club and Save for Occasion funds, gift cards and Member Prices for everyone still apply.",
+   "src": [
+    "rnz_1215noend"
+   ]
+  },
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 6:21pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "ABC, citing Woolworths staff and internal communications, reports that a week on Woolworths in Australia cannot reliably tell how much stock each store holds, staff are checking stock by hand, and some stores are getting seemingly random orders. Casual online-fulfilment shifts have been cancelled and some permanent staff asked to take leave. Staff were told online orders are cancelled until at least Wednesday, while deliveries from distribution centres to stores are increasing. Australia only.",
+   "src": [
+    "abc_1215chaos"
+   ]
+  },
   {
    "when": "2026-12-15",
    "stamp": "Tue 15 Dec, 12:22pm NZDT (NZ)",
@@ -1289,6 +1309,20 @@
    "when": "15 Dec 2026, 4:24pm NZDT",
    "short": "X post (unverified)",
    "href": "https://x.com/search?q=Woolworths%20NZ%20emailed%20customers%20Everyday%20Rewards&f=live"
+  },
+  "rnz_1215noend": {
+   "t": "Woolworths cyber attack: No end in sight for supermarket giant",
+   "site": "RNZ",
+   "when": "15 Dec 2026, 6:00pm NZDT",
+   "short": "RNZ: no end in sight",
+   "href": "https://www.rnz.co.nz/news/business/3223511/woolworths-cyber-attack-no-end-in-sight-for-supermarket-giant"
+  },
+  "abc_1215chaos": {
+   "t": "Woolworths struggles to track stock and roster staff a week into cyber attack",
+   "site": "ABC News",
+   "when": "15 Dec 2026, 6:21pm NZDT",
+   "short": "ABC: stock and staff chaos",
+   "href": "https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698"
   }
  }
 }

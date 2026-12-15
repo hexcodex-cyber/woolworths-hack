@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Tuesday 15 December 2026, 6:56pm (NZDT)",
-  "updated_iso": "2026-12-15T18:56+13:00",
+  "updated": "Tuesday 15 December 2026, 8:58pm (NZDT)",
+  "updated_iso": "2026-12-15T20:58+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 7:00pm NZDT (NZ)",
+   "tag": "Reported (NZ)",
+   "cls": "reported",
+   "text": "1News carries Woolworths NZ's latest customer message: the company is \"pulling out all stops\" to fill shelves, stock will vary by store and time of day, and \"if stock looks thin, more stock will be on the way\". Christmas hams, treats, chocolates and gifts are in stores. 1News also reports that the two cyberattacks on Woolworths exposed about 14 million records across Australia and New Zealand; Woolworths has not said how many of these relate to NZ customers. Still no recovery date.",
+   "src": [
+    "news1_1215stops"
+   ]
+  },
   {
    "when": "2026-12-15",
    "stamp": "Tue 15 Dec, 6:00pm NZDT (NZ)",
@@ -1323,6 +1333,13 @@
    "when": "15 Dec 2026, 6:21pm NZDT",
    "short": "ABC: stock and staff chaos",
    "href": "https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698"
+  },
+  "news1_1215stops": {
+   "t": "Woolworths 'pulling out all stops' to fill shelves, but no recovery date",
+   "site": "1News",
+   "when": "15 Dec 2026, 7:00pm NZDT",
+   "short": "1News: pulling out all stops",
+   "href": "https://www.1news.co.nz/2026/12/15/woolworths-pulling-out-all-stops-to-fill-shelves-but-no-recovery-date/"
   }
  }
 }

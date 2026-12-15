@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 6:56am (NZDT)",
-  "updated_iso": "2026-12-16T06:56+13:00",
+  "updated": "Wednesday 16 December 2026, 8:51am (NZDT)",
+  "updated_iso": "2026-12-16T08:51+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, 7:00am NZDT (Australia)",
+   "tag": "Analysis (Australia)",
+   "cls": "reported",
+   "text": "ABC News reports that, more than a week on, key Woolworths systems including online shopping and stock re-ordering are still offline and Woolworths has released no technical details of the incident. Cybersecurity experts told the ABC that how deeply the attacker got in will decide the recovery time, and that Woolworths could have to rebuild some IT systems from scratch if the compromise was deep. This is expert opinion, not a Woolworths statement; there is still no recovery date and no confirmation of ransomware.",
+   "src": [
+    "abc_1216experts"
+   ]
+  },
   {
    "when": "2026-12-15",
    "stamp": "Tue 15 Dec, 7:27pm-9:50pm NZDT (Australia)",
@@ -1365,6 +1375,13 @@
    "when": "15 Dec 2026, 7:27pm NZDT",
    "short": "Brisbane Times: automated DCs at full tilt",
    "href": "https://www.brisbanetimes.com.au/business/companies/high-tech-warehouses-keep-woolies-goods-moving-as-hack-fallout-spreads-20261215-p61mjq.html"
+  },
+  "abc_1216experts": {
+   "t": "Severity of Woolworths hack critical to recovery timelines, experts say",
+   "site": "ABC News",
+   "when": "16 Dec 2026, 7:00am NZDT",
+   "short": "ABC: experts on recovery time",
+   "href": "https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700"
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Tuesday 15 December 2026, 2:51pm (NZDT)",
-  "updated_iso": "2026-12-15T14:51+13:00",
+  "updated": "Tuesday 15 December 2026, 4:55pm (NZDT)",
+  "updated_iso": "2026-12-15T16:55+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,37 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 12:22pm NZDT (NZ)",
+   "tag": "Confirmed (NZ)",
+   "cls": "confirmed",
+   "text": "Woolworths told RNZ that refunds have now been processed for all NZ online orders cancelled when online shopping was shut down, and held payments have been released, but they can take some days to appear in bank accounts. Customers whose refund has not appeared are asked to call Woolworths Customer Care on 0800 40 40 40. Card companies say refunds can take up to 14 business days, usually about a week.",
+   "src": [
+    "rnz_1215refunds"
+   ]
+  },
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, morning NZDT (NZ)",
+   "tag": "Confirmed (NZ)",
+   "cls": "confirmed",
+   "text": "A new statement from Woolworths NZ managing director Sally Copland says NZ stores and distribution centres are open, stock is flowing through a mix of system-driven and manual procedures, and shoppers may see some gaps depending on the store and time of day. There is still no timeline to restore online shopping, the app or Everyday Rewards online services. Earning points, redeeming Everyday Rewards vouchers, Christmas Club funds and gift cards work in stores, and Member Prices apply to everyone at the checkout.",
+   "src": [
+    "smnews_1215copland",
+    "fmcg_1215copland"
+   ]
+  },
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 4:24pm NZDT (NZ)",
+   "tag": "Unverified (X)",
+   "cls": "unverified",
+   "text": "A poster on X claims Woolworths NZ emailed customers to say Everyday Rewards has ended because of the cyber attacks. No outlet has reported this, and it contradicts Woolworths NZ's statement the same day that shoppers can still earn points and redeem vouchers in store. It may be a misreading of an email about online Rewards services being paused. Treat it as unconfirmed.",
+   "src": [
+    "xRewardsClaim1215"
+   ]
+  },
   {
    "when": "2026-12-15",
    "stamp": "Tue 15 Dec, 2:25pm NZDT (Australia, likely)",
@@ -1230,6 +1261,34 @@
    "when": "15 Dec 2026, 2:25pm NZDT · unverified",
    "short": "X post",
    "href": "https://x.com/search?q=woolworths%20%22I%20work%20in%20the%20dc%22&f=live"
+  },
+  "rnz_1215refunds": {
+   "t": "Woolworths customer 'still waiting for refund' amid ongoing cyber attack",
+   "site": "RNZ",
+   "when": "15 Dec 2026, 12:22pm NZDT",
+   "short": "RNZ: refunds processed",
+   "href": "https://www.rnz.co.nz/news/personal-finance/3222685/woolworths-customer-still-waiting-for-refund-amid-ongoing-cyber-attack"
+  },
+  "smnews_1215copland": {
+   "t": "Woolworths Ensures Continued Stock Flow",
+   "site": "Supermarket News",
+   "when": "15 Dec 2026, NZDT",
+   "short": "Supermarket News: Copland statement",
+   "href": "https://supermarketnews.co.nz/news/woolworths/woolworths-ensures-continued-stock-flow/"
+  },
+  "fmcg_1215copland": {
+   "t": "Update from Woolworths NZ",
+   "site": "FMCG Business",
+   "when": "15 Dec 2026, NZDT",
+   "short": "FMCG Business: Copland statement",
+   "href": "https://www.fmcgbusiness.co.nz/update-from-woolworths-nz/"
+  },
+  "xRewardsClaim1215": {
+   "t": "Post claiming Woolworths NZ emailed customers that Everyday Rewards has ended (unverified)",
+   "site": "X",
+   "when": "15 Dec 2026, 4:24pm NZDT",
+   "short": "X post (unverified)",
+   "href": "https://x.com/search?q=Woolworths%20NZ%20emailed%20customers%20Everyday%20Rewards&f=live"
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Tuesday 15 December 2026, 12:52pm (NZDT)",
-  "updated_iso": "2026-12-15T12:52+13:00",
+  "updated": "Tuesday 15 December 2026, 2:51pm (NZDT)",
+  "updated_iso": "2026-12-15T14:51+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-15",
+   "stamp": "Tue 15 Dec, 2:25pm NZDT (Australia, likely)",
+   "tag": "Unverified (X)",
+   "cls": "unverified",
+   "text": "A poster on X who says they work in a Woolworths distribution centre (role not verified; the thread is about Melbourne) claims staff no longer believe the outage is still caused by the attack, and that systems work but are being kept off. This is an anonymous claim and nothing supports it. It fits Woolworths' own account that it chose to keep systems offline to contain the attack, but Woolworths has not said its systems are ready to restart.",
+   "src": [
+    "xDcClaim1215"
+   ]
+  },
   {
    "when": "2026-12-15",
    "stamp": "Tue 15 Dec, 12:29pm NZDT (Australia)",
@@ -1213,6 +1223,13 @@
    "when": "15 Dec 2026, 9:15am AEDT (11:15am NZDT)",
    "short": "ABC",
    "href": "https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080"
+  },
+  "xDcClaim1215": {
+   "t": "Post by a self-described Woolworths DC worker (unverified)",
+   "site": "X",
+   "when": "15 Dec 2026, 2:25pm NZDT · unverified",
+   "short": "X post",
+   "href": "https://x.com/search?q=woolworths%20%22I%20work%20in%20the%20dc%22&f=live"
   }
  }
 }

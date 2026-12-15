@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 8:51am (NZDT)",
-  "updated_iso": "2026-12-16T08:51+13:00",
+  "updated": "Wednesday 16 December 2026, 10:55am (NZDT)",
+  "updated_iso": "2026-12-16T10:55+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,26 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, 10:12am NZDT (Australia)",
+   "tag": "Unverified (Australia)",
+   "cls": "unverified",
+   "text": "The Daily Mail reports that security researcher Bob Diachenko says the stolen files appear far broader than the 14 million customer records Woolworths disclosed, listing employee details, identity-verification and credit records, BIG W parcel tracking, pet and health insurance records, invoices and more than 120,000 business accounts, with a file manifest of about 150,000 files (271GB). Woolworths has not confirmed this and maintains passwords were not in the affected database. The advice given: change any password reused from a Woolworths account, turn on two-factor authentication for email, and treat calls, texts and emails mentioning Woolworths, Everyday Rewards, BIG W or deliveries with suspicion even if the sender knows your address or date of birth. Not known how much, if any, of this relates to NZ.",
+   "src": [
+    "dm_1216trove"
+   ]
+  },
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, about 9:00am NZDT (Australia/NZ)",
+   "tag": "Reported",
+   "cls": "reported",
+   "text": "Associated Press reports that millions of the stolen Australian records have been listed for sale on the dark web (citing Australian outlets), that Woolworths says it has doubled the daily volume of stock moving since 9 December, and that fruit, vegetables, milk and meat are the items most likely to be missing in Australia. AP says consumer information in New Zealand was not exposed, which differs from earlier reports of 14 million records across both countries; Woolworths has not given an NZ breakdown. Poultry supplier Inghams has withdrawn its profit outlook, expecting a hit of up to A$20 million. Still no restore date for online shopping in either country.",
+   "src": [
+    "ap_1216shelves"
+   ]
+  },
   {
    "when": "2026-12-16",
    "stamp": "Wed 16 Dec, 7:00am NZDT (Australia)",
@@ -1382,6 +1402,20 @@
    "when": "16 Dec 2026, 7:00am NZDT",
    "short": "ABC: experts on recovery time",
    "href": "https://www.abc.net.au/news/2026-12-16/woolworths-hack-behind-the-scenes/107500700"
+  },
+  "dm_1216trove": {
+   "t": "Woolworths hack could be far worse than bosses say as cybersecurity expert uncovers massive trove of stolen data",
+   "site": "Daily Mail",
+   "when": "16 Dec 2026, 10:12am NZDT",
+   "short": "Daily Mail: researcher on stolen data",
+   "href": "https://www.dailymail.com/news/article-16372241/Woolworths-hack-far-worse-bosses-say-cybersecurity-expert-uncovers-massive-trove-stolen-data-Change-passwords-now.html"
+  },
+  "ap_1216shelves": {
+   "t": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "site": "Associated Press (via WFMZ)",
+   "when": "16 Dec 2026, about 9:00am NZDT",
+   "short": "AP: shelves empty, NZ data not exposed",
+   "href": "https://www.wfmz.com/business/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australia-s-woolworths-grocery-stores/article_d415131b-60c3-5754-b1dc-f354d5c66a74.html"
   }
  }
 }

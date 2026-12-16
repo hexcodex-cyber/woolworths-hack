@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 2:52pm (NZDT)",
-  "updated_iso": "2026-12-16T14:52+13:00",
+  "updated": "Wednesday 16 December 2026, 4:58pm (NZDT)",
+  "updated_iso": "2026-12-16T16:58+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, 3:40pm NZDT (NZ)",
+   "tag": "Reported (NZ)",
+   "cls": "reported",
+   "text": "RNZ reports New World and PAK'nSAVE are doing a brisk online trade while Woolworths NZ online shopping stays offline, and slots vary by store. Checked on Wednesday afternoon: PAK'nSAVE Royal Oak's first delivery slot was Friday 11am and Manukau had one at 8am Thursday; New World Birkenhead's first delivery was Saturday; PAK'nSAVE Whangarei had no click-and-collect slots before Christmas. Foodstuffs says trading is largely normal, online is busy, its systems are operating normally and it is working with suppliers to keep stores stocked through Christmas. RNZ also notes Woolworths has emailed customers their Everyday Rewards card barcodes for scanning in store and refunded monthly delivery-saver subscriptions (six-month ones extended by three months).",
+   "src": [
+    "rnz_1216online"
+   ]
+  },
   {
    "when": "2026-12-14",
    "stamp": "Mon 14 Dec, 2:12pm NZDT (NZ, newly added)",
@@ -739,13 +749,19 @@
    ],
    [
     "Shelves in NZ",
-    "No empty-shelf reports found"
+    "Gaps reported on some shelves, notably fresh items; Woolworths says it is \"pulling out all the stops\" to restock (RNZ, 15 Dec)"
+   ],
+   [
+    "Foodstuffs online (PAK'nSAVE, New World)",
+    "Busy; first slots 1-3+ days out at some Auckland stores, none before Christmas at some (RNZ, 16 Dec 3:40pm)"
    ]
   ],
   "src": [
    "oneNews",
    "rnzKnow",
-   "heraldDC"
+   "heraldDC",
+   "rnz_1215noend",
+   "rnz_1216online"
   ],
   "paras": [
    {
@@ -1476,6 +1492,13 @@
    "when": "15 Dec 2026, 5:39pm NZDT",
    "short": "RNZ: what to have ready",
    "href": "https://www.rnz.co.nz/news/emergencies_local/3223037/toilet-paper-cash-and-water-what-households-should-have-ready-for-a-tech-outage"
+  },
+  "rnz_1216online": {
+   "t": "How long will you wait for supermarket online shopping?",
+   "site": "RNZ",
+   "when": "16 Dec 2026, 3:40pm NZDT",
+   "short": "RNZ: Foodstuffs online slot waits",
+   "href": "https://www.rnz.co.nz/news/personal-finance/3232824/how-long-will-you-wait-for-supermarket-online-shopping"
   }
  }
 }

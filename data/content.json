@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 17 December 2026, 8:50am (NZDT)",
-  "updated_iso": "2026-12-17T08:50+13:00",
+  "updated": "Thursday 17 December 2026, 10:52am (NZDT)",
+  "updated_iso": "2026-12-17T10:52+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -23,10 +23,11 @@
    "label": "Online shopping, app, lockers",
    "state": "Offline until new year",
    "cls": "confirmed",
-   "note": "Woolworths (ASX, 16 Dec evening): not back before January, returning in stages; DoorDash delivery in some NZ locations from 16 Dec",
+   "note": "Woolworths (ASX, 16 Dec evening): not back before January, returning in stages; CEO reported (17 Dec) as saying 'weeks' into the new year and 'well before' Easter; DoorDash delivery in some NZ locations from 16 Dec",
    "src": [
     "rnz_1216newyear",
-    "gu_1216asx"
+    "gu_1216asx",
+    "dt_1217easter"
    ]
   },
   {
@@ -49,6 +50,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, about 10:30am NZDT (NZ and Australia)",
+   "tag": "Reported (restore timeline)",
+   "cls": "reported",
+   "text": "The Daily Telegraph (Australia) reports Woolworths Group CEO Amanda Bardwell as saying online shopping and the company's warehouse delivery systems will be back online \"weeks\" into the new year and \"well before\" Easter. This is the first rough outer limit given for the restore; there is still no firm date, and the report does not say whether New Zealand will follow the same timetable. Nothing changes for in-store shopping today.",
+   "src": [
+    "dt_1217easter"
+   ]
+  },
   {
    "when": "2026-12-16",
    "stamp": "Wed 16 Dec, about 10:20pm NZDT (Australia, data breach)",
@@ -1622,6 +1633,13 @@
    "when": "16 Dec 2026, 3:33pm NZDT",
    "short": "iTnews, 16 Dec",
    "href": "https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157"
+  },
+  "dt_1217easter": {
+   "t": "Woolworths will get its systems back online 'well before Easter', boss says",
+   "site": "The Daily Telegraph (Australia)",
+   "when": "17 Dec 2026, about 10:30am NZDT",
+   "short": "Daily Telegraph: back 'well before Easter'",
+   "href": "https://www.dailytelegraph.com.au/technology/online/woolworths-will-get-its-systems-back-online-well-before-easter-boss-says/news-story/1ce6c7d0698fe736eab437c7d6de2ca6"
   }
  }
 }

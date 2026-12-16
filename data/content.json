@@ -1,12 +1,12 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 6:57pm (NZDT)",
-  "updated_iso": "2026-12-16T18:57+13:00",
+  "updated": "Wednesday 16 December 2026, 8:55pm (NZDT)",
+  "updated_iso": "2026-12-16T20:55+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
-  "summary": "Woolworths has had two cyber incidents in a week. Online shopping, the app and Everyday Rewards online services have been off since Tuesday 8 December, and Woolworths still says it has no timeframe to restore them. NZ stores are open and cards and cash work. The NZ Herald reported on Tuesday night that Woolworths NZ told suppliers deliveries to three distribution centres were suspended until further notice, and nothing found since says that has been lifted. No NZ report of empty shelves has turned up, and nothing shows PAK'nSAVE or New World under strain. Woolworths has not said the attack is ransomware."
+  "summary": "Woolworths has had two cyber incidents in December. Online shopping, the app and Everyday Rewards online services have been off since Tuesday 8 December, and on 16 December Woolworths said they will not be restored until the new year, returning in stages; some Woolworths products can be ordered through DoorDash in parts of NZ from that day. NZ stores are open and cards and cash work, but many stores have gaps on shelves while distribution centres run on a mix of manual and existing systems. Foodstuffs (PAK'nSAVE, New World) says its systems are normal but online slots are busy. Woolworths has not said the attack is ransomware or named a group."
  },
  "tiles": [
   {
@@ -21,12 +21,12 @@
   },
   {
    "label": "Online shopping, app, lockers",
-   "state": "Offline",
+   "state": "Offline until new year",
    "cls": "confirmed",
-   "note": "Since Tue 8 Dec; no restore date given",
+   "note": "Woolworths (ASX, 16 Dec evening): not back before January, returning in stages; DoorDash delivery in some NZ locations from 16 Dec",
    "src": [
-    "rnzKnow",
-    "rnzReeling"
+    "rnz_1216newyear",
+    "gu_1216asx"
    ]
   },
   {
@@ -49,6 +49,18 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, about 7:40pm NZDT (NZ and Australia)",
+   "tag": "Official (Woolworths)",
+   "cls": "confirmed",
+   "text": "In a statement to the ASX on Wednesday evening, Woolworths Group CEO Amanda Bardwell said online services will not be restored until the new year, so no online Christmas orders. Services will come back in stages \"once we know they are safe\". In the meantime a range of Woolworths supermarket products can be delivered through DoorDash in Australia and, from today, in a number of New Zealand locations. She said hundreds of engineers and global cyber experts are working in rotating shifts with government support, stores are getting regular deliveries but many have gaps, and distribution centres are rerouting stock using a mix of manual and existing systems, so customers should expect an inconsistent experience in the days ahead. Woolworths says refunds have been processed for all outstanding online orders and held payments have been released. It still has not said it is ransomware or named a group.",
+   "src": [
+    "rnz_1216newyear",
+    "gu_1216asx",
+    "nzh_1216asx"
+   ]
+  },
   {
    "when": "2026-12-16",
    "stamp": "Wed 16 Dec, 5:32pm NZDT (NZ)",
@@ -614,6 +626,17 @@
    "src": [
     "rnzReeling"
    ]
+  },
+  {
+   "iso": "2026-12-16",
+   "lead": "Wed 16 Dec",
+   "title": "Online shopping off until the new year",
+   "text": "Woolworths tells the ASX online services will not return before January and will come back in stages; DoorDash delivery of some Woolworths products starts in parts of NZ; outstanding online orders refunded.",
+   "src": [
+    "rnz_1216newyear",
+    "gu_1216asx",
+    "nzh_1216asx"
+   ]
   }
  ],
  "claims": [
@@ -753,7 +776,15 @@
    ],
    [
     "Woolworths NZ website, app, online orders, lockers",
-    "Offline since Tue 8 Dec; no timeframe"
+    "Offline since Tue 8 Dec; Woolworths says not restored until the new year, then in stages (16 Dec)"
+   ],
+   [
+    "Woolworths products via DoorDash",
+    "Available in a number of NZ locations from Wed 16 Dec (Woolworths statement)"
+   ],
+   [
+    "Online order refunds",
+    "Woolworths says all outstanding online orders refunded and held payments released (16 Dec)"
    ],
    [
     "FreshChoice delivery",
@@ -769,7 +800,7 @@
    ],
    [
     "Shelves in NZ",
-    "Gaps reported on some shelves, notably fresh items; Woolworths says it is \"pulling out all the stops\" to restock (RNZ, 15 Dec)"
+    "Gaps reported in many stores; Woolworths says stores get regular deliveries but supply is inconsistent (RNZ, 16 Dec 7:45pm)"
    ],
    [
     "Foodstuffs online (PAK'nSAVE, New World)",
@@ -781,7 +812,10 @@
    "rnzKnow",
    "heraldDC",
    "rnz_1215noend",
-   "rnz_1216online"
+   "rnz_1216online",
+   "rnz_1216newyear",
+   "gu_1216asx",
+   "nzh_1216asx"
   ],
   "paras": [
    {
@@ -884,8 +918,8 @@
  "scenarios": [
   {
    "lead": "A",
-   "title": "Systems restored within days",
-   "text": "Signs to watch: Woolworths gives a restore date; the website and app come back; suppliers are told DC deliveries have resumed. Effect: online shopping and Rewards return, and the supply worry fades."
+   "title": "Systems restored in stages from January",
+   "text": "Woolworths has now said online services will not return before the new year. Signs to watch: a January restore date; the website and app returning in stages; suppliers told DC deliveries have resumed. Effect: online shopping and Rewards return gradually, and the supply worry fades."
   },
   {
    "lead": "B",
@@ -1533,6 +1567,27 @@
    "when": "16 Dec 2026, 5:32pm NZDT",
    "short": "X: shopper relays staff claim on NZ drivers",
    "href": "https://x.com/search?q=Woolworths%20NZ%20delivery%20drivers%20contract%20laid%20off&f=live"
+  },
+  "rnz_1216newyear": {
+   "t": "Woolworths online shopping to remain unavailable until new year",
+   "site": "RNZ",
+   "when": "16 Dec 2026, 7:45pm NZDT",
+   "short": "RNZ: online off until new year",
+   "href": "https://www.rnz.co.nz/news/business/3235771/woolworths-online-shopping-to-remain-unavailable-until-new-year"
+  },
+  "gu_1216asx": {
+   "t": "Woolworths says online shopping won't return until 2027 after cyber-attacks",
+   "site": "The Guardian",
+   "when": "16 Dec 2026, about 7:41pm NZDT",
+   "short": "Guardian: ASX statement, DoorDash",
+   "href": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+  },
+  "nzh_1216asx": {
+   "t": "Woolworths online shopping will not be restored until 2027 after cyber attack breached systems",
+   "site": "NZ Herald",
+   "when": "16 Dec 2026, about 7:47pm NZDT",
+   "short": "NZ Herald: not until 2027",
+   "href": "https://www.nzherald.co.nz/nz/woolworths-will-not-be-restored-until-2027-after-cyber-attack-compromised-online-shopping/WHUQE5YFBBAG7ESGABCEOBRGTA/"
   }
  }
 }

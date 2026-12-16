@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 8:55pm (NZDT)",
-  "updated_iso": "2026-12-16T20:55+13:00",
+  "updated": "Wednesday 16 December 2026, 10:53pm (NZDT)",
+  "updated_iso": "2026-12-16T22:53+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,17 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, about 10:20pm NZDT (Australia, data breach)",
+   "tag": "Reported (data breach)",
+   "cls": "reported",
+   "text": "Woolworths says it has been granted an interim injunction in the NSW Supreme Court over potentially affected stolen data, and is investigating claims that the data was accidentally published online by the attackers; it calls those claims unverified and is due back in court on Friday (ABC). Separately, iTnews reports a security researcher found stolen files on an open web server, with no password, for three to four days in early December. He says they included pet telehealth user records (passwords hashed), pet insurance claim images, and parcel tracking records for BIG W, Everyday Market and Everyday Rewards orders, and that file timestamps suggest data was being taken from 1 December, before Woolworths detected the attack. Neither report says whether New Zealand customer data was in those files. Ransomware has still not been confirmed and no group has been named. Be wary of anyone offering or referring to 'leaked' Woolworths data.",
+   "src": [
+    "abc_1216injunction",
+    "itn_1216openserver"
+   ]
+  },
   {
    "when": "2026-12-16",
    "stamp": "Wed 16 Dec, about 7:40pm NZDT (NZ and Australia)",
@@ -672,6 +683,15 @@
    [
     "stuffKnow",
     "stuffPrivacy"
+   ]
+  ],
+  [
+   "Woolworths has an interim court injunction over the stolen data, and is investigating claims it was published online",
+   "Injunction confirmed by Woolworths; publication claims unverified",
+   "reported",
+   [
+    "abc_1216injunction",
+    "itn_1216openserver"
    ]
   ],
   [
@@ -1588,6 +1608,20 @@
    "when": "16 Dec 2026, about 7:47pm NZDT",
    "short": "NZ Herald: not until 2027",
    "href": "https://www.nzherald.co.nz/nz/woolworths-will-not-be-restored-until-2027-after-cyber-attack-compromised-online-shopping/WHUQE5YFBBAG7ESGABCEOBRGTA/"
+  },
+  "abc_1216injunction": {
+   "t": "Woolworths says it has emergency court order as stolen data allegedly shared online",
+   "site": "ABC News",
+   "when": "16 Dec 2026, about 10:20pm NZDT",
+   "short": "ABC, 16 Dec",
+   "href": "https://www.abc.net.au/news/2026-12-16/stolen-data-from-woolworths-hack-allegedly-made-public/107505124"
+  },
+  "itn_1216openserver": {
+   "t": "Stolen Woolworths data left on open server for days",
+   "site": "iTnews",
+   "when": "16 Dec 2026, 3:33pm NZDT",
+   "short": "iTnews, 16 Dec",
+   "href": "https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157"
   }
  }
 }

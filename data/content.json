@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 17 December 2026, 10:52am (NZDT)",
-  "updated_iso": "2026-12-17T10:52+13:00",
+  "updated": "Thursday 17 December 2026, 12:55pm (NZDT)",
+  "updated_iso": "2026-12-17T12:55+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -23,11 +23,13 @@
    "label": "Online shopping, app, lockers",
    "state": "Offline until new year",
    "cls": "confirmed",
-   "note": "Woolworths (ASX, 16 Dec evening): not back before January, returning in stages; CEO reported (17 Dec) as saying 'weeks' into the new year and 'well before' Easter; DoorDash delivery in some NZ locations from 16 Dec",
+   "note": "Woolworths (ASX, 16 Dec evening): not back before January, returning in stages; CEO reported (17 Dec) as saying 'weeks' into the new year and 'well before' Easter, and told staff full recovery will take 'many months'; DoorDash delivery from 70+ NZ stores (Auckland, Wellington, Christchurch), 150+ by 19 Dec",
    "src": [
     "rnz_1216newyear",
     "gu_1216asx",
-    "dt_1217easter"
+    "dt_1217easter",
+    "rnz_1217doordash",
+    "abc_1217staff"
    ]
   },
   {
@@ -50,6 +52,26 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, 11:39am NZDT (NZ)",
+   "tag": "Official (Woolworths NZ)",
+   "cls": "confirmed",
+   "text": "Woolworths NZ managing director Sally Copland says its DoorDash grocery delivery now covers more than 70 Woolworths stores across Auckland, Wellington and Christchurch, with coverage expected to grow to more than 150 locations across the North and South Islands by Saturday 19 December. About 10,000 products are available, including fresh produce, meat and dairy. She said Woolworths' own online services will not be restored until 2027, and all Woolworths stores remain open (RNZ).",
+   "src": [
+    "rnz_1217doordash"
+   ]
+  },
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, 10:58am NZDT (mainly Australia)",
+   "tag": "Reported (staff briefing)",
+   "cls": "reported",
+   "text": "ABC News (republished by RNZ) reports Woolworths Group CEO Amanda Bardwell told staff in an internal briefing on Wednesday that \"full operational recovery will take many months\" and that the company is \"operating like it's 1980\" with many manual workarounds. An internal letter seen by the ABC says casual workers' hours could be reduced, with permanent and part-time staff given priority. The ABC says Adelaide, south-east Queensland, Melbourne and Sydney stores have been worst affected; the report does not give a separate picture for New Zealand stores. Ransomware has still not been confirmed by Woolworths.",
+   "src": [
+    "abc_1217staff"
+   ]
+  },
   {
    "when": "2026-12-17",
    "stamp": "Thu 17 Dec, about 10:30am NZDT (NZ and Australia)",
@@ -1640,6 +1662,20 @@
    "when": "17 Dec 2026, about 10:30am NZDT",
    "short": "Daily Telegraph: back 'well before Easter'",
    "href": "https://www.dailytelegraph.com.au/technology/online/woolworths-will-get-its-systems-back-online-well-before-easter-boss-says/news-story/1ce6c7d0698fe736eab437c7d6de2ca6"
+  },
+  "rnz_1217doordash": {
+   "t": "Woolworths NZ announces DoorDash delivery partnership as cyber attack disruptions drag on",
+   "site": "RNZ",
+   "when": "17 Dec 2026, 11:39am NZDT",
+   "short": "RNZ: DoorDash in 70+ NZ stores, 150+ by 19 Dec",
+   "href": "https://www.rnz.co.nz/news/business/3248393/woolworths-nz-announces-doordash-delivery-partnership-as-cyber-attack-disruptions-drag-on"
+  },
+  "abc_1217staff": {
+   "t": "What Woolworths staff have been told as supermarket deals with cyber attack fallout",
+   "site": "ABC News via RNZ",
+   "when": "17 Dec 2026, 10:58am NZDT",
+   "short": "ABC/RNZ: staff told recovery 'many months'",
+   "href": "https://www.rnz.co.nz/news/business/3247529/what-woolworths-staff-have-been-told-as-supermarket-deals-with-cyber-attack-fallout"
   }
  }
 }

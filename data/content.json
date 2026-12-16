@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 12:58pm (NZDT)",
-  "updated_iso": "2026-12-16T12:58+13:00",
+  "updated": "Wednesday 16 December 2026, 2:52pm (NZDT)",
+  "updated_iso": "2026-12-16T14:52+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,17 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-14",
+   "stamp": "Mon 14 Dec, 2:12pm NZDT (NZ, newly added)",
+   "tag": "Official advice (NZ)",
+   "cls": "confirmed",
+   "text": "New Zealand's National Emergency Management Agency (NEMA) has published advice on preparing for cyber incidents and technology outages that could disrupt banking, shopping and communication: keep essential supplies at home (media reports describe about three days' worth of water, long-lasting food and toilet paper), keep a small amount of cash including small notes and coins, back up important files, and have other ways to communicate and pay. The advice is general and does not mention Woolworths, but it was released during the Woolworths disruption.",
+   "src": [
+    "nema_1214cyber",
+    "rnz_1215nema"
+   ]
+  },
   {
    "when": "2026-12-16",
    "stamp": "Wed 16 Dec, 10:46am NZDT (Australia/NZ)",
@@ -1451,6 +1462,20 @@
    "when": "16 Dec 2026, 9:24am NZDT",
    "short": "SMH: ASD looking at criminal gangs",
    "href": "https://www.smh.com.au/business/companies/investigators-probing-whether-criminal-gangs-are-behind-woolworths-attacks-20261216-p61mrn.html"
+  },
+  "nema_1214cyber": {
+   "t": "Be prepared for a cyber incident or technology outage",
+   "site": "National Emergency Management Agency (NZ)",
+   "when": "14 Dec 2026, 2:12pm NZDT",
+   "short": "NEMA: prepare for tech outages",
+   "href": "https://www.civildefence.govt.nz/about/news-and-events/news-and-events/be-prepared-for-a-cyber-incident-or-technology-outage"
+  },
+  "rnz_1215nema": {
+   "t": "Toilet paper, cash and water: What households should have ready for a tech outage",
+   "site": "RNZ",
+   "when": "15 Dec 2026, 5:39pm NZDT",
+   "short": "RNZ: what to have ready",
+   "href": "https://www.rnz.co.nz/news/emergencies_local/3223037/toilet-paper-cash-and-water-what-households-should-have-ready-for-a-tech-outage"
   }
  }
 }

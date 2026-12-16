@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Wednesday 16 December 2026, 4:58pm (NZDT)",
-  "updated_iso": "2026-12-16T16:58+13:00",
+  "updated": "Wednesday 16 December 2026, 6:57pm (NZDT)",
+  "updated_iso": "2026-12-16T18:57+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -49,6 +49,26 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, 5:32pm NZDT (NZ)",
+   "tag": "Unverified (NZ)",
+   "cls": "unverified",
+   "text": "A shopper posting publicly on X says that, when they asked in a Woolworths NZ store about their usual home-delivery driver, they were told NZ delivery drivers are contractors and have all been 'laid off' while online shopping is down. This is a second-hand claim; the poster does not claim to work for Woolworths and asked others to confirm it. Woolworths NZ has not said anything about delivery drivers, and no news outlet has reported it.",
+   "src": [
+    "x_1216driver"
+   ]
+  },
+  {
+   "when": "2026-12-16",
+   "stamp": "Wed 16 Dec, about 3:50pm NZDT (Australia)",
+   "tag": "Reported (Australia)",
+   "cls": "reported",
+   "text": "7NEWS reports that the farmer-owned dairy co-operative Norco has warned the Woolworths disruption is putting more pressure on Australian dairy farmers before Christmas, when milk sales usually surge. It says shortages of fresh produce, meat and milk continue in areas including Adelaide, southeast Queensland, Sydney and Melbourne, and Woolworths has warned of continued gaps while it restores systems.",
+   "src": [
+    "7n_1216norco"
+   ]
+  },
   {
    "when": "2026-12-16",
    "stamp": "Wed 16 Dec, 3:40pm NZDT (NZ)",
@@ -1499,6 +1519,20 @@
    "when": "16 Dec 2026, 3:40pm NZDT",
    "short": "RNZ: Foodstuffs online slot waits",
    "href": "https://www.rnz.co.nz/news/personal-finance/3232824/how-long-will-you-wait-for-supermarket-online-shopping"
+  },
+  "7n_1216norco": {
+   "t": "Dairy giant warns of fresh blow to farmers as Woolworths hack continues to cause Christmas supply concerns",
+   "site": "7NEWS",
+   "when": "16 Dec 2026, about 3:50pm NZDT",
+   "short": "7NEWS: Norco warns farmers hit",
+   "href": "https://7news.com.au/news/dairy-giant-warns-of-fresh-blow-to-farmers-as-woolworths-hack-continues-to-cause-christmas-supply-concerns--c-23306161"
+  },
+  "x_1216driver": {
+   "t": "Public post by an NZ shopper (second-hand claim)",
+   "site": "X",
+   "when": "16 Dec 2026, 5:32pm NZDT",
+   "short": "X: shopper relays staff claim on NZ drivers",
+   "href": "https://x.com/search?q=Woolworths%20NZ%20delivery%20drivers%20contract%20laid%20off&f=live"
   }
  }
 }

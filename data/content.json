@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 17 December 2026, 12:55pm (NZDT)",
-  "updated_iso": "2026-12-17T12:55+13:00",
+  "updated": "Thursday 17 December 2026, 2:54pm (NZDT)",
+  "updated_iso": "2026-12-17T14:54+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -52,6 +52,17 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, about 2:20pm NZDT (Australia and NZ)",
+   "tag": "Reported (security / markets)",
+   "cls": "reported",
+   "text": "The Australian Financial Review reports Woolworths Group CEO Amanda Bardwell was unable to guarantee that the hackers have been fully expelled from the company's systems, which helps explain why online services are staying off until the new year. Shares in Woolworths fell about 3% in Thursday morning trade, taking the slide since the day before the first attack to about 14% (roughly A$7bn in market value), according to The Guardian's live coverage. In New Zealand, National Emergency Management Agency head David Gawn told ABC TV that the government's advice to keep three days of food, toilet paper and cash on hand is \"not about panic\" but about being prepared. Woolworths has still not confirmed ransomware or named a group.",
+   "src": [
+    "afr_1217expelled",
+    "gu_1217live"
+   ]
+  },
   {
    "when": "2026-12-17",
    "stamp": "Thu 17 Dec, 11:39am NZDT (NZ)",
@@ -1676,6 +1687,20 @@
    "when": "17 Dec 2026, 10:58am NZDT",
    "short": "ABC/RNZ: staff told recovery 'many months'",
    "href": "https://www.rnz.co.nz/news/business/3247529/what-woolworths-staff-have-been-told-as-supermarket-deals-with-cyber-attack-fallout"
+  },
+  "afr_1217expelled": {
+   "t": "Woolworths CEO Amanda Bardwell unable to guarantee systems are fully secure as online shopping disruptions continue into 2027",
+   "site": "Australian Financial Review",
+   "when": "17 Dec 2026",
+   "short": "AFR: CEO can't guarantee hackers expelled",
+   "href": "https://www.afr.com/companies/retail/woolworths-ceo-can-t-guarantee-hackers-expelled-from-its-systems-20261217-p61n5t"
+  },
+  "gu_1217live": {
+   "t": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value",
+   "site": "The Guardian (live)",
+   "when": "17 Dec 2026, about 1:20pm NZDT",
+   "short": "Guardian live: shares down ~14%, NEMA 'not about panic'",
+   "href": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
   }
  }
 }

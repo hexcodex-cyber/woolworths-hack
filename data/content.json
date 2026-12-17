@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 17 December 2026, 6:53pm (NZDT)",
-  "updated_iso": "2026-12-17T18:53+13:00",
+  "updated": "Thursday 17 December 2026, 8:56pm (NZDT)",
+  "updated_iso": "2026-12-17T20:56+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -52,6 +52,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, 4:22pm NZDT (Australia)",
+   "tag": "Reported (Australian government / investigation)",
+   "cls": "reported",
+   "text": "The Sydney Morning Herald reports that Australian Home Affairs and Cyber Security Minister Tony Burke said the Australian Signals Directorate is narrowing its search for those responsible, with investigators firmly focused on organised criminal gangs, though he did not rule out state-sponsored involvement. Burke said there is still no timeline for Woolworths' systems to return to normal, and declined to advise Australian households to stockpile supplies, unlike New Zealand's preparedness advice, warning it could worsen shortages. Fresh food shortages are reported in Sydney and Melbourne, with wider grocery problems in South East Queensland. Separately, draft terms of reference were released for a proposed Australian Senate inquiry into the outage, food security and possible compensation for farmers; Woolworths' CEO is expected to be called next year. This is Australian news and does not change anything for NZ stores. Woolworths has still not confirmed ransomware or named a group.",
+   "src": [
+    "smh_1217senate"
+   ]
+  },
   {
    "when": "2026-12-17",
    "stamp": "Thu 17 Dec, 3:45pm NZDT (Australia and NZ)",
@@ -1735,6 +1745,13 @@
    "when": "Thu 17 Dec 2026, 3:45pm NZDT",
    "short": "1News/AAP: expert says systems being rebuilt; ARTEX claim",
    "href": "https://www.1news.co.nz/2026/12/17/how-self-help-tool-was-weaponised-in-woolworths-hack/"
+  },
+  "smh_1217senate": {
+   "t": "Woolworths to face Senate inquiry as Burke rules out household stockpiles",
+   "site": "Sydney Morning Herald",
+   "when": "Thu 17 Dec 2026, 4:22pm NZDT (updated 5:42pm NZDT)",
+   "short": "SMH: Senate inquiry push; Burke rules out stockpile advice",
+   "href": "https://www.smh.com.au/politics/federal/food-security-and-farmer-compensation-on-agenda-for-senate-woolworths-probe-20261217-p61na3.html"
   }
  }
 }

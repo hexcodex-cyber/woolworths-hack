@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 17 December 2026, 8:56pm (NZDT)",
-  "updated_iso": "2026-12-17T20:56+13:00",
+  "updated": "Thursday 17 December 2026, 11:00pm (NZDT)",
+  "updated_iso": "2026-12-17T23:00+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -52,6 +52,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, 5:50pm NZDT (NZ)",
+   "tag": "Reported (NZ shelves)",
+   "cls": "reported",
+   "text": "RNZ Checkpoint visited Woolworths Grey Lynn on Wednesday afternoon and found gaps across most of the store: toilet paper, paper towels, bottled water and sugar were virtually empty, chicken was low, and pasta, rice, cereal and long-life milk were short. Checkpoint also saw gaps or low stock at Auckland's Victoria Street, Hobsonville, Manurewa and Waiheke Island stores, Papanui (Christchurch), Te Rapa (Hamilton) and several Whangarei stores. A contracted overnight cleaner at Tikipunga, Whangarei, said the store is stocking six to seven pallets a night instead of the usual 15 to 20, and said they were told truck loads from Auckland had been put on hold, with only one arriving this week (not confirmed by Woolworths). Woolworths says every store in Australia and NZ is getting regular deliveries but many have gaps, with distribution centres rerouting stock using manual and existing systems, so extra stock may arrive at different times of day or night.",
+   "src": [
+    "rnz_1217shelves"
+   ]
+  },
   {
    "when": "2026-12-17",
    "stamp": "Thu 17 Dec, 4:22pm NZDT (Australia)",
@@ -1752,6 +1762,13 @@
    "when": "Thu 17 Dec 2026, 4:22pm NZDT (updated 5:42pm NZDT)",
    "short": "SMH: Senate inquiry push; Burke rules out stockpile advice",
    "href": "https://www.smh.com.au/politics/federal/food-security-and-farmer-compensation-on-agenda-for-senate-woolworths-probe-20261217-p61na3.html"
+  },
+  "rnz_1217shelves": {
+   "t": "Empty shelves hit Woolworths stores with no fix until after new year",
+   "site": "RNZ (Checkpoint)",
+   "when": "Thu 17 Dec, 5:50pm NZDT",
+   "short": "RNZ",
+   "href": "https://www.rnz.co.nz/news/business/3251097/empty-shelves-hit-woolworths-stores-with-no-fix-until-after-new-year"
   }
  }
 }

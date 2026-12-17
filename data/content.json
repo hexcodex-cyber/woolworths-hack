@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 17 December 2026, 4:57pm (NZDT)",
-  "updated_iso": "2026-12-17T16:57+13:00",
+  "updated": "Thursday 17 December 2026, 6:53pm (NZDT)",
+  "updated_iso": "2026-12-17T18:53+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -52,6 +52,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, 3:45pm NZDT (Australia and NZ)",
+   "tag": "Unverified (how the attack happened)",
+   "cls": "unverified",
+   "text": "An AAP report (published by 1News) quotes Adelaide University cybersecurity expert Jill Slay as saying the long delay suggests Woolworths is having to completely rebuild its systems, which she called good practice. She said her understanding is that a self-check tool called ARTEX, meant to show whether a network had been hacked, was obtained and \"weaponised\" by criminals. Woolworths has not confirmed this, and has still not confirmed ransomware or named a group. The same report says an apparent attack on the e-commerce platform Yotpo has affected customer data at several retailers, including Kathmandu and David Jones; David Jones confirmed names and email addresses were accessed and told customers to watch for suspicious emails and texts.",
+   "src": [
+    "1n_1217artex"
+   ]
+  },
   {
    "when": "2026-12-17",
    "stamp": "Thu 17 Dec, 12:03pm NZDT (mainly Australia)",
@@ -1716,8 +1726,15 @@
    "t": "Australia's Woolworths warns of more gaps on shelves after hack",
    "site": "AFP (via RFI)",
    "when": "Thu 17 Dec 2026, 12:03pm NZDT",
-   "short": "AFP",
+   "short": "AFP: CEO warns gaps on shelves in coming days",
    "href": "https://www.rfi.fr/en/international-news/20261216-australia-s-woolworths-warns-of-more-gaps-on-shelves-after-hack"
+  },
+  "1n_1217artex": {
+   "t": "How a self-help tool was 'weaponised' in Woolworths hack",
+   "site": "1News (AAP)",
+   "when": "Thu 17 Dec 2026, 3:45pm NZDT",
+   "short": "1News/AAP: expert says systems being rebuilt; ARTEX claim",
+   "href": "https://www.1news.co.nz/2026/12/17/how-self-help-tool-was-weaponised-in-woolworths-hack/"
   }
  }
 }

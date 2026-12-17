@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Woolworths cyberattack: what's known",
-  "updated": "Thursday 17 December 2026, 2:54pm (NZDT)",
-  "updated_iso": "2026-12-17T14:54+13:00",
+  "updated": "Thursday 17 December 2026, 4:57pm (NZDT)",
+  "updated_iso": "2026-12-17T16:57+13:00",
   "kicker": "Briefing · Thursday 10 December 2026",
   "h1": "What's known about the Woolworths cyberattack",
   "sub": "Confirmed reports, unverified claims and possible next steps, kept apart",
@@ -52,6 +52,16 @@
   }
  ],
  "latest": [
+  {
+   "when": "2026-12-17",
+   "stamp": "Thu 17 Dec, 12:03pm NZDT (mainly Australia)",
+   "tag": "Reported (shelves / growers)",
+   "cls": "reported",
+   "text": "AFP reports Woolworths Group CEO Amanda Bardwell told the ABC that customers \"will continue to see gaps on our shelves\" in the coming days, and that there is still no date for online services to return beyond \"at least the new year\". Woolworths says it is rerouting supplies across states and regions. AFP says growers in Australia have unsold cherries, mangoes and strawberries piling up because logistics systems are offline; a Western Australian strawberry grower told AFP her Perth market agent's cool rooms are full and she has stopped picking. The report is about Australia and does not give a separate picture for New Zealand stores. Woolworths has still not confirmed ransomware or named a group.",
+   "src": [
+    "afp_1217gaps"
+   ]
+  },
   {
    "when": "2026-12-17",
    "stamp": "Thu 17 Dec, about 2:20pm NZDT (Australia and NZ)",
@@ -1701,6 +1711,13 @@
    "when": "17 Dec 2026, about 1:20pm NZDT",
    "short": "Guardian live: shares down ~14%, NEMA 'not about panic'",
    "href": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb"
+  },
+  "afp_1217gaps": {
+   "t": "Australia's Woolworths warns of more gaps on shelves after hack",
+   "site": "AFP (via RFI)",
+   "when": "Thu 17 Dec 2026, 12:03pm NZDT",
+   "short": "AFP",
+   "href": "https://www.rfi.fr/en/international-news/20261216-australia-s-woolworths-warns-of-more-gaps-on-shelves-after-hack"
   }
  }
 }
